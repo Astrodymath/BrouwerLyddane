@@ -7,7 +7,8 @@ date-released: 2026-11-29
 authors:
   - family-names: Martinusi
     given-names: Vladimir
-    affiliation: "Technion – Israel Institute of Technology, Faculty of Aerospace Engineering"
+    affiliation: "Stephen B. Klein Faculty of Aerospace Engineering, Technion – Israel Institute of Technology"
+    orcid: "https://orcid.org/0000-0001-9689-7657"
 repository-code: "https://github.com/Astrodymath/BrouwerLyddane"
 license:
   - BSD-3-Clause
