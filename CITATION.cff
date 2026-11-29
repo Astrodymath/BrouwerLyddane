@@ -3,6 +3,7 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "BrouwerLyddane: Brouwer–Lyddane mean and osculating elements for MATLAB, generated from scratch"
 version: "1.2"
+doi: 10.5281/zenodo.24643604
 date-released: 2026-11-29
 authors:
   - family-names: Martinusi

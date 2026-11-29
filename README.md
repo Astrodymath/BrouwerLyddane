@@ -6,7 +6,7 @@ scratch, twice, by two independent derivations (sympy and Maple) that share no c
 paper. The release ships the derivations, the generated code, the tests, and two separate checks with their
 success conditions, so that every statement of the documentation can be reproduced.
 
-Version 1.2 (v01-02), 29 Nov 2026.
+Version 1.2 (v01-02), 29 Nov 2026. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643604.svg)](https://doi.org/10.5281/zenodo.24643604)
 
 ## What is in this release
 
@@ -71,5 +71,5 @@ and the success-condition files, not removed.
 ## Citation and licence
 
 Author: Vladimir Martinusi (ORCID 0000-0001-9689-7657). Licence: BSD 3-Clause (`LICENSE`), with the exception
-named above. How to cite: `CITATION.cff` (GitHub shows it as "Cite this repository"); each release is archived on
-Zenodo with its own DOI.
+named above. How to cite: `CITATION.cff` (GitHub shows it as "Cite this repository"); version 1.2 is archived on
+Zenodo with the DOI [10.5281/zenodo.24643604](https://doi.org/10.5281/zenodo.24643604); later releases get their own DOI.
