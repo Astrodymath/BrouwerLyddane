@@ -20,12 +20,32 @@ Version 1.2 (v01-02), 29 Nov 2026.
 | `LICENSE` | BSD 3-Clause (the toolbox, the derivations, the tests and the checks). One file is an exception: `check1b/gen/bl_numpy.py`, a transcription of Orekit's Brouwer–Lyddane model, is under the Apache License 2.0 (`check1b/gen/LICENSE-APACHE-2.0.txt`, `check1b/gen/NOTICE_bl_numpy.md`) |
 | `CITATION.cff` | how to cite this release |
 
-## Quick start
+## Getting started
 
-    addpath('C:\path\to\BrouwerLyddane')                       % the folder itself, not genpath
-    opt = bl_options();                                         % classical theory, EGM2008 J2..J5
-    [mean0, info] = bl_osc2mean(bl_rv2coe(r0, v0, opt.mu), opt);  % r0 [km], v0 [km/s]
-    [osc, r, v] = bl_propagate(mean0, 0:60:86400, opt);         % one day, every minute
+1. **Download** the zip of the latest release from https://github.com/Astrodymath/BrouwerLyddane/releases (the
+   same files are archived on Zenodo) and unzip it anywhere. MATLAB R2019a or later, or GNU Octave, is all the
+   toolbox needs.
+2. **Add the toolbox folder itself to the path** (the folder `BrouwerLyddane` inside the release; not `genpath`):
+
+       addpath('C:\path\to\BrouwerLyddane')
+
+3. **A complete example**, from a position and velocity to one day of propagation (copy and paste):
+
+       opt = bl_options();                       % classical Brouwer–Lyddane, EGM2008 J2..J5; km, km/s, rad
+       r0  = [6878.137 0 0];                     % position at the epoch [km], frame with z along the Earth's pole
+       v0  = [0 4.7286 5.9660];                  % velocity [km/s]: near-circular low Earth orbit, i = 51.6 deg
+       [mean0, info] = bl_osc2mean(bl_rv2coe(r0, v0, opt.mu), opt);   % mean elements [a e i raan argp M]
+       t   = 0:60:86400;                         % one day, every minute [s from the epoch]
+       [osc, r, v] = bl_propagate(mean0, t, opt);   % osculating elements (N-by-6), r [km] and v [km/s] (N-by-3)
+       fprintf('mean a = %.3f km, e = %.6f, i = %.4f deg\n', mean0(1), mean0(2), rad2deg(mean0(3)))
+
+   It prints `mean a = 6872.372 km, e = 0.001258, i = 51.5804 deg`; `info.status` is 0 (converged), and
+   `r(end,:)` is the position one day later.
+4. **Read next**: `BrouwerLyddane/README.md` is the user manual (every function, the options and why the defaults
+   are classical, errors and warnings, accuracy); `BrouwerLyddane/examples/` has three scripts (basic use; critical
+   inclination, near 180° and e = i = 0; an operational batch from r, v). `help BrouwerLyddane` lists the functions.
+5. **To check the toolbox on your computer**: `cd BrouwerLyddane/tests`, then `run_tests` (about 30 s in MATLAB;
+   the last line is `ALL TESTS PASSED`). The complete validation, step by step, is in `VALIDATION.md`.
 
 Brouwer–Lyddane mean elements are not the mean elements of a two-line element set (TLE); never mix the two.
 
@@ -50,5 +70,6 @@ and the success-condition files, not removed.
 
 ## Citation and licence
 
-Author: Vladimir Martinusi. Licence: BSD 3-Clause (`LICENSE`), with the exception named above. A citable DOI will
-be added at release.
+Author: Vladimir Martinusi (ORCID 0000-0001-9689-7657). Licence: BSD 3-Clause (`LICENSE`), with the exception
+named above. How to cite: `CITATION.cff` (GitHub shows it as "Cite this repository"); each release is archived on
+Zenodo with its own DOI.
