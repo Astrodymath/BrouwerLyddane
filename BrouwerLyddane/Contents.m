@@ -1,5 +1,5 @@
 % BrouwerLyddane  Brouwer-Lyddane mean <-> osculating elements, zonal J2..J5 (generated from scratch)
-% Version 1.2 26-Nov-2026
+% Version 1.3 29-Nov-2026
 %
 % Conversions
 %   bl_mean2osc       - Osculating elements from mean elements

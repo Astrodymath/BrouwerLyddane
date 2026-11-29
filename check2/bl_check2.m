@@ -25,11 +25,13 @@ function ok = bl_check2(source)
 %       (P2.1-P2.5); and constant e, i over 15/s days, i.e. a fixed swing of the perigee, 3 orbits: LEOe at 40 deg,
 %       the same orbit at 55 deg (where the J5 long-period terms are large) and 58 deg with the Phipps option (P2.6)
 %   P3  canonicity: the mean -> osculating map is a canonical transformation through first order, so its Jacobian
-%       D in Delaunay variables satisfies D' Omega D = Omega + O(J2^2), 5 states (one with the Phipps option, which
-%       derives its long-period terms from a modified generating function and so stays canonical)
+%       D in canonical variables satisfies D' Omega D = Omega + O(J2^2), 10 states (one with the Phipps option,
+%       which derives its long-period terms from a modified generating function and so stays canonical; five
+%       near-circular or near-equatorial). D is taken in Poincare variables, which are regular at e = 0 and i = 0,
+%       by fourth-order central differences (v01-06; SUCCESS_CONDITIONS.md says why not Delaunay variables)
 %   Rows marked (info) are printed but not tested; SUCCESS_CONDITIONS.md says why.
 %   A NaN in any orbit or state (failed integration, unsolved bl_osc2mean row, NaN state) makes its item fail.
-%   Check 2 version v01-05 (P2.6 on three orbits; NaN guard over all orbits; faster force model, same numbers).
+%   Check 2 version v01-06 (P3.1 in Poincare variables, fourth-order differences, 10 states; P1, P2 as v01-05).
 if nargin < 1 || isempty(source), source = 'sympy'; end
 here = fileparts(mfilename('fullpath'));
 pkg = fullfile(fileparts(here), 'BrouwerLyddane');
@@ -46,7 +48,7 @@ ws0 = cell(size(WID));
 for j = 1:numel(WID), ws0{j} = warning('off', WID{j}); end
 cleanWarn = onCleanup(@() cellfun(@warning, ws0, 'UniformOutput', false));
 rec('reset'); t_all = tic;
-fprintf('BrouwerLyddane check 2 (version v01-05), %s\n', stamp);
+fprintf('BrouwerLyddane check 2 (version v01-06), %s\n', stamp);
 fprintf('MATLAB/Octave version %s, %s\n', version, computer);
 fprintf('package: %s\ncoefficient functions: %s\n\n', fileparts(which('bl_mean2osc')), source);
 d0 = bl_options();
@@ -174,28 +176,33 @@ chk('P2.6', 'mean e and i from the truth constant over a fixed swing of the peri
 % ======================================================================== P3
 S3 = {'LEOe', [7378.137 0.05 40 0.3 1.1 0.4], 'brouwer'; 'E30', [12000 0.3 50 2.0 4.0 3.0], 'brouwer';
       'GTO', [24396 0.7283 20 0.3 1.1 0.4], 'brouwer'; 'RET', [8000 0.1 130 1.0 2.0 1.5], 'brouwer';
-      'MOL', [26600 0.74 63.4 0.3 4.7 0.4], 'phipps'};
+      'MOL', [26600 0.74 63.4 0.3 4.7 0.4], 'phipps';
+      'LEO', [6878.137 0.001 51.6 0.3 1.1 0.4], 'brouwer'; 'SSO', [7078.137 0.001 98.2 0.3 1.1 0.4], 'brouwer';
+      'GNSS', [26560 0.01 55 0.3 1.1 0.4], 'brouwer'; 'EQe', [7000 0.05 0.01 0.3 1.1 0.4], 'brouwer';
+      'EQ', [7000 1e-5 0.01 0.3 1.1 0.4], 'brouwer'};
 Om = [zeros(3) eye(3); -eye(3) zeros(3)];
-fprintf('   P3 table: max |D''Omega D - Omega| in Delaunay variables (momenta in units of L) at full J2; ratios; |c1|/E\n');
+fprintf('   P3 table: max |D''Omega D - Omega| in Poincare variables (scaled by L) at full J2; ratios; |c1|/E\n');
+fprintf('   (D by fourth-order central differences, step 1e-5 in lambda, Lambda/L and x/sqrt(L), y/sqrt(L))\n');
 q3 = zeros(size(S3, 1), 1);
 for k = 1:size(S3, 1)
     el = S3{k, 2}; m0 = [el(1:2) el(3)*pi/180 el(4:6)]; v = zeros(3, 1);
     for h = 1:3
         opt = opt_s(S(h), 'critical', S3{k, 3}, 'retrograde', 'mirror');
-        y0 = kep2del(m0, opt.mu); L0 = y0(4);
-        sc = [1 1 1 L0 L0 L0]; D = zeros(6);
-        for j = 1:6
-            hj = 1e-5*sc(j); yp = y0; ym = y0; yp(j) = yp(j) + hj; ym(j) = ym(j) - hj;
-            D(:, j) = (osc_del(yp, opt) - osc_del(ym, opt))/(2*hj);
+        y0 = kep2poi(m0, opt.mu); L0 = y0(4); r0 = sqrt(L0);
+        sc = [1 r0 r0 L0 r0 r0]; D = zeros(6);
+        for j = 1:6                              % fourth-order central differences (truncation error h^4)
+            ej = zeros(1, 6); ej(j) = 1e-5*sc(j);
+            D(:, j) = (8*(osc_poi(y0 + ej, opt) - osc_poi(y0 - ej, opt)) ...
+                       - (osc_poi(y0 + 2*ej, opt) - osc_poi(y0 - 2*ej, opt)))/(12*ej(j));
         end
-        Dy = diag(1./sc)*D*diag(sc);             % Jacobian in (l, g, h, L/L0, G/L0, H/L0): the form is again Omega
+        Dy = diag(1./sc)*D*diag(sc);             % Jacobian in the scaled variables: the form is L0 Omega, Omega again
         v(h) = max(max(abs(Dy.'*Om*Dy - Om)));
         if any(~isfinite(Dy(:))), v(h) = NaN; end
     end
     [q3(k), rr] = order_fit(v, S);
     fprintf('   %-5s %10.3e   ratios %6.3f %6.3f   |c1|/E %7.4f\n', S3{k, 1}, v(1), rr, q3(k));
 end
-chk('P3.1', 'mean -> osculating map canonical through first order: max |c1|/E, 5 states', worst(q3), 0.05);
+chk('P3.1', 'mean -> osculating map canonical through first order: max |c1|/E, 10 states', worst(q3), 0.05);
 
 % ======================================================================== verdict
 R = rec('get'); np = sum([R.pass]); nt = numel(R);
@@ -253,19 +260,29 @@ M = bl_osc2mean(bl_rv2coe(Y(:,1:3), Y(:,4:6), opt.mu), opt);
 if any(~isfinite(M(:))), M = []; end        % max and min would skip NaN rows silently
 end
 
-function y = kep2del(k, mu)
-% Delaunay variables (l, g, h, L, G, H) from [a e i raan argp M]
-L = sqrt(mu*k(1)); G = L*sqrt(1 - k(2)^2);
-y = [k(6) k(5) k(4) L G G*cos(k(3))];
+function y = kep2poi(k, mu)
+% Poincare canonical variables y = (lambda, y1, y2, Lambda, x1, x2) from [a e i raan argp M], v01-06:
+% lambda = M + argp + raan, Lambda = L, x1 + i y1 = sqrt(2 (L - G)) exp(-i (argp + raan)),
+% x2 + i y2 = sqrt(2 (G - H)) exp(-i raan). The symplectic form dLambda^dlambda + dx1^dy1 + dx2^dy2 equals
+% dL^dl + dG^dg + dH^dh, so (lambda, y1, y2; Lambda, x1, x2) are canonical, and regular at e = 0 and i = 0.
+% L - G = L e^2/(1 + eta) and G - H = 2 G sin^2(i/2) are computed without cancellation.
+L = sqrt(mu*k(1)); eta = sqrt(1 - k(2)^2); G = L*eta;
+r1 = sqrt(2*L*k(2)^2/(1 + eta)); r2 = sqrt(4*G)*abs(sin(k(3)/2));
+f1 = -(k(5) + k(4)); f2 = -k(4);
+y = [k(6) + k(5) + k(4), r1*sin(f1), r2*sin(f2), L, r1*cos(f1), r2*cos(f2)];
 end
 
-function y = osc_del(yin, opt)
-% osculating Delaunay variables from mean Delaunay variables (angles kept on the branch of the input)
-mu = opt.mu; L = yin(4); G = yin(5); H = yin(6);
-m = [L^2/mu, sqrt(max(0, 1 - (G/L)^2)), acos(H/G), yin(3), yin(2), yin(1)];
-k = bl_mean2osc(m, opt);
-y = kep2del(k, mu);
-y(1:3) = yin(1:3) + mod(y(1:3) - yin(1:3) + pi, 2*pi) - pi;
+function k = poi2kep(y, mu)
+% [a e i raan argp M] from Poincare variables (inverse of kep2poi; 1 - (G/L)^2 = P1 (2L - P1)/L^2)
+L = y(4); P1 = (y(5)^2 + y(2)^2)/2; P2 = (y(6)^2 + y(3)^2)/2;
+f1 = atan2(y(2), y(5)); f2 = atan2(y(3), y(6)); G = L - P1;
+k = [L^2/mu, sqrt(P1*(2*L - P1))/L, 2*asin(min(1, sqrt(P2/(2*G)))), -f2, f2 - f1, y(1) + f1];
+end
+
+function y = osc_poi(yin, opt)
+% osculating Poincare variables from mean Poincare variables (lambda kept on the branch of the input)
+y = kep2poi(bl_mean2osc(poi2kep(yin, opt.mu), opt), opt.mu);
+y(1) = yin(1) + mod(y(1) - yin(1) + pi, 2*pi) - pi;
 end
 
 function U = potential(x, mu, re, J)

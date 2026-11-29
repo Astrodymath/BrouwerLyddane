@@ -1,6 +1,6 @@
 # check2: the BrouwerLyddane package checked by its own defining properties
 
-Version v01-05 (26 Nov 2026; text updated on 29 Nov 2026 with the author's MATLAB results, the script is unchanged), for package version 1.2 (v01-02). The package is not modified.
+Version v01-06 (29 Nov 2026), for package version 1.3 (v01-03). The package is not modified.
 
 Check 1 (run_tests, check 1B and the Maple regeneration) compares the package with other codes and with a
 numerical truth. Check 2 is a different method. It uses no reference code and no reference numbers, only
@@ -15,6 +15,14 @@ first-order part. The mutation test (`run_mutants.m`) runs the check on nine del
 package, each with one first-order defect; each must fail. This shows what the check can see; it does not prove
 that it sees every possible defect. Details, the success condition of every item, the expected values and the
 limits are in `SUCCESS_CONDITIONS.md`.
+
+What changed in v01-06: item P3.1 (canonicity of the mean → osculating map) takes the Jacobian in Poincaré
+variables, which are regular at e = 0 and i = 0, by fourth-order central differences, and runs on ten states
+instead of five, five of them near-circular or near-equatorial (LEO, SSO, GNSS, EQe, EQ). The old item used
+Delaunay variables and second-order differences; its finite-difference error grows like e⁻⁵, so it could not be
+used below e ≈ 0.03, and all its states had e ≥ 0.05. Its released results were right, but canonicity was not
+tested where Brouwer–Lyddane is used most. Details: `SUCCESS_CONDITIONS.md`, "The variables of P3.1" and
+"Changes", 6. No other item changed.
 
 What changed in v01-05 (after the reviews of rc9): item P2.6 runs on three orbits instead of one (the old orbit, at
 40°, is nearly blind to the J5 long-period terms, and no item used the Phipps forms where the order test applies);

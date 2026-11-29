@@ -1,5 +1,26 @@
 # Changes
 
+## 1.3 (v01-03), 29 Nov 2026
+
+Check 2 only. No function of the toolbox changed (in `BrouwerLyddane/` only this file, the version line of
+`Contents.m` and the version line of `README.md`), so every number the package computes is the same as in 1.2.
+
+- **Check 2 v01-06: the canonicity item P3.1 now covers near-circular and near-equatorial orbits.** Up to v01-05,
+  P3.1 took the Jacobian of the mean → osculating map in Delaunay variables by second-order central differences
+  (step 1e-5). Two weaknesses were found on 29 Nov 2026 while writing the paper on the package: the second-order
+  formula adds an error (h²/6)·(third derivatives) that is of first order in the field scale s, so even an exactly
+  canonical map shows a first-order part proportional to h²; and in Delaunay variables those derivatives grow like
+  e⁻⁵. With e lowered on its LEOe state, v01-05 would have failed the clean package at e = 0.02 (0.99 against the
+  tolerance 0.05). Its five states all had e ≥ 0.05, so its released results were right, but canonicity was not
+  tested on near-circular or near-equatorial orbits. v01-06 takes the Jacobian in Poincaré variables, which are
+  canonical and regular at e = 0 and i = 0, with fourth-order central differences, and adds LEO and SSO
+  (e = 0.001), GNSS (e = 0.01), EQe (i = 0.01°) and EQ (e = 1e-5, i = 0.01°). The clean package gives at most
+  1.6e-4 on the ten states; P3.1 catches M1–M3 as before; the verdicts of check 2 (10 of 10) and of the mutation
+  test (every mutant fails) are unchanged. Details: `check2/SUCCESS_CONDITIONS.md`, "The variables of P3.1" and
+  "Changes", 6.
+- Version 1.3 in `README.md`, `CITATION.cff`, `.zenodo.json` and `Contents.m`. The Zenodo DOI of 1.3 is added
+  when its archive exists.
+
 ## 1.2 (v01-02), first public release, 29 Nov 2026
 
 The release is release candidate 11 below, which the author checked on 29 Nov 2026 (every code and data file

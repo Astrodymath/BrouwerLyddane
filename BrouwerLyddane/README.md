@@ -1,6 +1,6 @@
 # BrouwerLyddane: Brouwer–Lyddane mean ↔ osculating elements for MATLAB
 
-Version 1.2. Brouwer's (1959) artificial-satellite theory with Lyddane's (1963) non-singular assembly, for the
+Version 1.3. Brouwer's (1959) artificial-satellite theory with Lyddane's (1963) non-singular assembly, for the
 zonal problem J2…J5. Every coefficient function is **generated symbolically from scratch**; nothing is transcribed
 from a paper. Two independent generators produce them: a sympy derivation (`sympy/`, files `private/sy_*.m`,
 shipped and used by default) and Maple worksheets (`maple/`, files `private/mp_*.m`, written when you run them).

@@ -1,7 +1,8 @@
 # Check 2 of the BrouwerLyddane MATLAB package: success conditions
 
-Check version v01-05 (26 Nov 2026; text updated on 29 Nov 2026 with the author's MATLAB results, the script is unchanged), for package version 1.2 (v01-02) (see the package
-CHANGELOG). Script: `bl_check2.m` v01-05, same item IDs and tolerances as v01-00 (rc4); P2.6 now on three orbits.
+Check version v01-06 (29 Nov 2026), for package version 1.3 (v01-03) (see the package CHANGELOG). Script:
+`bl_check2.m` v01-06, same item IDs and tolerances as v01-00 (rc4); P2.6 on three orbits (since v01-05); P3.1 in
+Poincaré variables, with fourth-order differences, on ten states (v01-06, see "The variables of P3.1").
 Mutation test: `run_mutants.m` (new in v01-05), nine mutants.
 
 ## What check 2 is, and how it differs from check 1
@@ -107,7 +108,7 @@ departs from the theory on purpose (by up to 100 % of T2 at 63.4°), and there t
 | P2.4 | mean longitude λ = Ω + ω + M from the truth against λ(0) + (rates from `bl_secular_rates`) t | max abs(λ − λ(0) − λ̇ t) [rad] | same | same |
 | P2.5 | mean node Ω from the truth against Ω(0) + Ω̇ t | max abs(Ω − Ω(0) − Ω̇ t) [rad] | same | same |
 | P2.6 | mean e and mean i from the truth over 15/s days (ode113, RelTol 1e-12, 2000 epochs), i.e. a fixed perigee swing at every level (LEOe 87°, LEOe55 29°, PH58 14°) | max − min of e, and of i | 3 orbits: LEOe (40°), LEOe55 (55°), PH58 (58°, Phipps option) | max of the six \|c1\|/E(1) ≤ 0.05 |
-| P3.1 | Jacobian D of the map mean Delaunay → osculating Delaunay (central differences, step 1e-5 in angles and in momenta/L): D′ Ω D = Ω + O(J2²) | max abs(D_y′ Ω D_y − Ω), D_y in (l, g, h, L/L0, G/L0, H/L0) | 5 states: LEOe, E30, GTO, RET (130°), MOL (Phipps) | max \|c1\|/E(1) ≤ 0.05 |
+| P3.1 | Jacobian D of the map mean → osculating in Poincaré variables (fourth-order central differences, step 1e-5 in λ, Λ/L, x/√L, y/√L): D′ Ω D = Ω + O(J2²) | max abs(D_y′ Ω D_y − Ω), D_y in (λ, y₁/√L0, y₂/√L0, Λ/L0, x₁/√L0, x₂/√L0) | 10 states: LEOe, E30, GTO, RET (130°), MOL (Phipps), LEO, SSO, GNSS, EQe, EQ | max \|c1\|/E(1) ≤ 0.05 |
 
 A NaN or Inf anywhere (a failed integration, an unsolved `bl_osc2mean` row, a NaN state) makes the item fail: the
 largest value over the orbits of an item is taken by `worst()`, which returns NaN if any value is not finite
@@ -122,9 +123,36 @@ Orbits (a [km], e, i [deg]):
 - EQe 7000, 0.05, 0.01; EQ 7000, 1e-5, 0.01;
 - GNSS 26560, 0.01, 55; GTO 24396, 0.7283, 7; MOL 26600, 0.74, 63.4 (Phipps option); HEO 70000, 0.9, 30.
 
-Angles are Ω = 0.3, ω = 1.1, M = 0.4 rad (P2 uses true anomaly 0.4 rad). P3 states: E30 = 12000 km, 0.3, 50°;
-RET = 8000 km, 0.1, 130°; GTO at 20°. All runs use retrograde = 'mirror' and the default constants of
+Angles are Ω = 0.3, ω = 1.1, M = 0.4 rad (P2 uses true anomaly 0.4 rad). P3 states: E30 = 12000 km, 0.3, 50°
+(Ω = 2.0, ω = 4.0, M = 3.0 rad); RET = 8000 km, 0.1, 130° (Ω = 1.0, ω = 2.0, M = 1.5 rad); GTO at 20°; MOL with
+ω = 4.7 rad; LEOe, LEO, SSO, GNSS, EQe and EQ as above. All runs use retrograde = 'mirror' and the default constants of
 `bl_options` (EGM2008 J2–J5).
+
+**The variables of P3.1 (v01-06).** Canonicity can be tested in any canonical variables. v01-06 uses Poincaré's:
+
+λ = M + ω + Ω, Λ = L, x₁ + i y₁ = √(2(L − G)) e^(−i(ω + Ω)), x₂ + i y₂ = √(2(G − H)) e^(−iΩ),
+
+with the Delaunay momenta L = √(μa), G = L√(1 − e²), H = G cos i. The form dΛ∧dλ + dx₁∧dy₁ + dx₂∧dy₂ equals
+dL∧dl + dG∧dg + dH∧dh, so (λ, y₁, y₂; Λ, x₁, x₂) are canonical, and they are regular at e = 0 and i = 0, where the
+Delaunay angles are not defined. The script computes L − G = L e²/(1 + √(1 − e²)) and G − H = 2G sin²(i/2), and
+back e = √(P₁(2L − P₁))/L with P₁ = L − G, so that no cancellation occurs near e = 0 or i = 0 (with
+√(1 − (G/L)²), the round-off of e near e = 0 alone gave first-order parts up to 0.24 in a trial). The Jacobian is
+taken in the scaled variables (λ, y/√L0, Λ/L0, x/√L0), in which the form is L0 times the standard one, by
+fourth-order central differences, [8(f(y + h) − f(y − h)) − (f(y + 2h) − f(y − 2h))]/(12h), with h = 1e-5.
+
+Why not Delaunay variables, as in v01-00 to v01-05. Two weaknesses of the old item were found on 29 Nov 2026,
+while writing the paper on the package. (i) The second-order central difference has the error (h²/6)·(third
+derivatives of the map). The map is the identity plus O(s), so this error is of first order in s: even an exactly
+canonical map shows a first-order part proportional to h². On LEOe it was the whole value 4.5e-3 of the clean
+package and the 0.023 of mutant M4 (both 0.0000 with fourth-order differences at the same step). (ii) In Delaunay
+variables these derivatives grow like e⁻⁵ (the chart has the scale 1 − G/L ≈ e²/2 near e = 0). With e lowered on
+LEOe, the item of v01-05 would have given the clean package 0.042 at e = 0.03 and 0.99 at e = 0.02, a false
+failure. All five states of v01-05 had e ≥ 0.05, so its results were right, but canonicity was not tested on
+near-circular or near-equatorial orbits, where Brouwer–Lyddane is used most. In Poincaré variables the map is
+smooth at e = 0. In the Python mirror of the package, the near-circular states GNSS, LEO, EQ and a circular orbit
+(e = 0 exactly) give first-order parts of at most 8e-4 for every step from 1e-4 to 1e-6 with either difference
+formula (at most 2e-4 with the fourth-order formula and h = 1e-5 on all ten states of the script).
+v01-06 therefore adds LEO, SSO (e = 0.001), GNSS (0.01), EQe (i = 0.01°) and EQ (e = 1e-5, i = 0.01°).
 
 ## Rows printed for information only
 
@@ -293,7 +321,8 @@ mutant value to the two or three digits shown. Every mutant is caught by at leas
    catches it strongly (P1.3).
 3. **P2.6 added.** Mutant M4 (the J3 part of all long-period terms with the wrong sign) was built to test a
    canonical, H_z-preserving long-period defect. In the 9-item version it passed P1.1, P1.2, P1.3 and P3.1 (largest
-   value 0.023, measured), as the argument above predicts. Mean e and i along the truth over a fixed swing of the
+   value 0.023, measured), as the argument above predicts. (The 0.023 was the finite-difference error of the old
+   Delaunay Jacobian, not a property of M4; with the item of v01-06, M4 gives 1.3e-3. See 6.) Mean e and i along the truth over a fixed swing of the
    perigee catch it strongly (P2.6, 1.03).
    **A prediction that was wrong.** Before the final run we wrote here that M4 would also pass every short-window P2
    item. It does not: it fails P2.2 (0.088) and P2.5 (0.106), both on LEO and SSO (e = 0.001), while LEOe, GNSS
@@ -313,3 +342,11 @@ mutant value to the two or three digits shown. Every mutant is caught by at leas
    2.4 times faster in Octave); no item, tolerance or other orbit changed. The text "if and only if all its
    first-order terms are right" (v01-00 to v01-04) claimed more than the check shows and is replaced. The P1 to P2.5
    values of the Octave run of v01-05 are identical to those of v01-04 to every printed digit.
+6. **v01-06, P3.1 on near-circular and near-equatorial orbits.** The Jacobian is taken in Poincaré variables
+   instead of Delaunay variables, by fourth-order instead of second-order central differences, and five
+   near-circular or near-equatorial states are added (see "The variables of P3.1", which also gives the reason:
+   the old item had a first-order finite-difference error of its own, which grows like e⁻⁵, so it could not be
+   used below e ≈ 0.03 and was run only at e ≥ 0.05). No other item, tolerance or orbit changed. On the clean
+   package P3.1 gives at most 1.6e-4 on the ten states (v01-05: 4.5e-3 on five). In the mutation test P3.1 still
+   catches M1, M2 and M3 (1.35, 1.01, 1.10 in Octave; v01-05: 1.14, 1.00, 1.54), and M4–M9 pass P3.1, as they must:
+   their maps are canonical. Every mutant is still caught by the same other items as before.
