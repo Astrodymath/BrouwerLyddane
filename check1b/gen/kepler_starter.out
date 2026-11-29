@@ -1,0 +1,5 @@
+grid: 300 e values in [0, 1 - 2^-52], 2401 M values in [-pi, pi) (dense near 0)
+worst starter error   |E0 - E|     = 3.574e-03 rad  at M = -1.690e+00, e = 1 - 7.216e-15
+worst relative error  |E0 - E|/|E| = 1.524e-03      at M = 1.568e+00, e = 1 - 1.155e-14
+Halley steps needed: at most 3
+reference E against mpmath (50 digits, 7260 points): max |E - E_exact|/max(1, |E|) = 4.18e-13 (1882 eps, at e -> 1 near M = 0); in units of the conditioning bound eps (|E| + |M|)/(1 - e cos E): at most 0.86

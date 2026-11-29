@@ -1,0 +1,9 @@
+GNU Octave 8.4, package rc10 (sympy functions), run 2026-11-26 12:25 UTC:
+>> tide_effect
+J2 tide-free 1.082626173852e-03  zero-tide 1.082635506306e-03  rel diff 8.620e-06
+LEO   1 day: max |dr| =    3.967 m, at 1 day    3.964 m
+SSO   1 day: max |dr| =    6.995 m, at 1 day    6.878 m
+LEOe  1 day: max |dr| =    6.012 m, at 1 day    6.012 m
+GNSS  1 day: max |dr| =    0.152 m, at 1 day    0.051 m
+GTO   1 day: max |dr| =    2.979 m, at 1 day    2.979 m
+GEO   1 day: max |dr| =    0.171 m, at 1 day    0.171 m

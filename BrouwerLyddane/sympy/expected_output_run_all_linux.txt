@@ -1,0 +1,90 @@
+---- sy_1_shortperiod.py
+     PASS  W1 2pi-periodic in f apart from the secular term
+     PASS  W1 = Brouwer (1959) eq. (15) (comparison only)             (exact)
+     sy_1: 7 PASS, 0 FAIL
+     (3 s, log ra10lin/sy_1_shortperiod.log)
+---- sy_2_secondorder.py
+     PASS  S* linear in J3 and J5 (odd zonals enter only through J3/J2, J5/J2)
+           ng = 3*J2*(5*c**2 - 1)/(4*a**(7/2)*(e - 1)**2*(e + 1)**2)
+     sy_2: 12 PASS, 0 FAIL
+     (369 s, log ra10lin/sy_2_secondorder.log)
+---- sy_3_lhd.py
+           brackets done (1088 s)
+     PASS  K2 (Lie-Hori-Deprit) = H2* (von Zeipel), J2^2 part         (exact)
+     sy_3: 4 PASS, 0 FAIL
+     (1091 s, log ra10lin/sy_3_lhd.log)
+---- sy_4_lyddane.py
+     PASS  negative control: the generic test sees Tc -> Tc (1 + 1e-4) in PH_de
+     PASS  negative control: the generic test sees Tcp -> Tcp (1 + 1e-4) in PH_dz
+     sy_4: 84 PASS, 0 FAIL
+     (56 s, log ra10lin/sy_4_lyddane.log)
+---- sy_5_codegen.py
+     PASS  sy_lpp_dz: only its arguments
+     PASS  19 functions
+     sy_5: 29 PASS, 0 FAIL
+     (6 s, log ra10lin/sy_5_codegen.log)
+---- sy_6_refvals.py
+     REF_LP_sdh := 0.0000876696496930600133842533800637:
+     REF_LP_dz := 0.000167450198758947940020320212749:
+     sy_6: 0 PASS, 0 FAIL
+     (3 s, log ra10lin/sy_6_refvals.log)
+---- sy_7_assembly.py
+     PASS  ref30_fun_sec.csv written                                  (54 points x 3 functions)
+     PASS  Kepler references: residual |E - e sin E - M| < 1e-27 (1 + |M|) (max 5.42e-27)
+     sy_7: 69 PASS, 0 FAIL
+     (7 s, log ra10lin/sy_7_assembly.log)
+---- make_vectors.py
+     phipps classical valid 191 of 300
+     phipps mirror valid 300 of 300
+     written to ra10lin/vectors
+     (0 s, log ra10lin/make_vectors.log)
+---- check_bl7_logic.py
+     PASS  ref30_mean2osc_phipps_mirror.csv: max error of a (relative), e, i        3.08e-30 (tol 1e-25)
+     PASS  ref30_mean2osc_phipps_mirror.csv: states with 0.598 < |x| < 0.612 (must be none) 0.00e+00 (tol 0e+00)
+     check_bl7_logic: 22 PASS, 0 FAIL
+     (6 s, log ra10lin/check_bl7_logic.log)
+
+---- comparison with the shipped files
+SAME  private/sy_lp_dI.m
+SAME  private/sy_lp_de.m
+SAME  private/sy_lp_dz.m
+SAME  private/sy_lp_edl.m
+SAME  private/sy_lp_sdh.m
+SAME  private/sy_lpp_dI.m
+SAME  private/sy_lpp_de.m
+SAME  private/sy_lpp_dz.m
+SAME  private/sy_lpp_edl.m
+SAME  private/sy_lpp_sdh.m
+SAME  private/sy_sec_dsg.m
+SAME  private/sy_sec_dsh.m
+SAME  private/sy_sec_dsl.m
+SAME  private/sy_sp_dI.m
+SAME  private/sy_sp_da.m
+SAME  private/sy_sp_de.m
+SAME  private/sy_sp_dz.m
+SAME  private/sy_sp_edl.m
+SAME  private/sy_sp_sdh.m
+SAME  sympy/pymirror/bl_gen_sympy.py
+SAME  maple/BL_reference_values.mpl
+SAME  tests/vectors/ref30_coe2rv.csv
+SAME  tests/vectors/ref30_constants.csv
+SAME  tests/vectors/ref30_fun_lp.csv
+SAME  tests/vectors/ref30_fun_lpp.csv
+SAME  tests/vectors/ref30_fun_sec.csv
+SAME  tests/vectors/ref30_fun_sp.csv
+SAME  tests/vectors/ref30_kepler.csv
+SAME  tests/vectors/ref30_mean2osc_brouwer_classical.csv
+SAME  tests/vectors/ref30_mean2osc_brouwer_mirror.csv
+SAME  tests/vectors/ref30_mean2osc_phipps_classical.csv
+SAME  tests/vectors/ref30_mean2osc_phipps_mirror.csv
+SAME  tests/vectors/ref30_rates.csv
+SAME  tests/vectors/ref30_t2.csv
+SAME  tests/vectors/kepler.csv
+SAME  tests/vectors/mean2osc_brouwer_classical.csv
+SAME  tests/vectors/mean2osc_brouwer_mirror.csv
+SAME  tests/vectors/mean2osc_phipps_classical.csv
+SAME  tests/vectors/mean2osc_phipps_mirror.csv
+SAME  tests/vectors/osc2mean_phipps_mirror.csv
+SAME  tests/vectors/rates_phipps_mirror.csv
+
+run_all: every step passed, every shipped file reproduced in 1541 s

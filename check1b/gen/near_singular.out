@@ -1,0 +1,72 @@
+near the critical inclination: brouwer / phipps [m]
+  LEO e=0.01 i  55.0000  x -0.6449  brouwer       1974.1  phipps       1974.1
+  LEO e=0.01 i  58.0000  x -0.4041  brouwer       2184.6  phipps       2184.6
+  LEO e=0.01 i  60.0000  x -0.2500  brouwer       2772.9  phipps       2772.8
+  LEO e=0.01 i  60.7000  x -0.1975  brouwer       3090.0  phipps       3083.6
+  LEO e=0.01 i  61.5000  x -0.1384  brouwer       3636.3  phipps       3521.5
+  LEO e=0.01 i  62.0000  x -0.1020  brouwer       4192.7  phipps       3737.2
+  LEO e=0.01 i  62.5000  x -0.0661  brouwer       5139.0  phipps       3721.7
+  LEO e=0.01 i  62.7000  x -0.0518  brouwer       5839.3  phipps       3612.7
+  LEO e=0.01 i  63.0000  x -0.0305  brouwer      10188.4  phipps       3326.6
+  LEO e=0.01 i  63.3000  x -0.0094  brouwer      32404.2  phipps       2908.8
+  LEO e=0.01 i  63.4349  x -0.0000  brouwer          nan  phipps       2690.3
+  LEO e=0.01 i  63.6000  x +0.0115  brouwer          nan  phipps       2409.2
+  LEO e=0.01 i  64.0000  x +0.0392  brouwer       8880.7  phipps       1738.8
+  LEO e=0.01 i  64.2000  x +0.0529  brouwer       6788.8  phipps       2064.3
+  LEO e=0.01 i  64.5000  x +0.0733  brouwer       5146.3  phipps       2486.2
+  LEO e=0.01 i  65.0000  x +0.1070  brouwer       3851.7  phipps       2842.5
+  LEO e=0.01 i  66.4000  x +0.1986  brouwer       2708.1  phipps       2673.7
+  LEO e=0.01 i  70.0000  x +0.4151  brouwer       2487.1  phipps       2487.1
+  E15        i  55.0000  x -0.6449  brouwer       2526.9  phipps       2526.9
+  E15        i  58.0000  x -0.4041  brouwer       2444.2  phipps       2444.2
+  E15        i  60.0000  x -0.2500  brouwer       2493.6  phipps       2489.7
+  E15        i  60.7000  x -0.1975  brouwer       2587.7  phipps       2544.3
+  E15        i  61.5000  x -0.1384  brouwer       2868.2  phipps       2507.2
+  E15        i  62.0000  x -0.1020  brouwer       3324.0  phipps       2293.3
+  E15        i  62.5000  x -0.0661  brouwer       5797.8  phipps       3081.7
+  E15        i  62.7000  x -0.0518  brouwer       8620.2  phipps       3387.5
+  E15        i  63.0000  x -0.0305  brouwer      18203.7  phipps       3668.1
+  E15        i  63.3000  x -0.0094  brouwer          nan  phipps       3644.8
+  E15        i  63.4349  x -0.0000  brouwer          nan  phipps       3524.2
+  E15        i  63.6000  x +0.0115  brouwer          nan  phipps       3289.3
+  E15        i  64.0000  x +0.0392  brouwer      19453.3  phipps       2422.5
+  E15        i  64.2000  x +0.0529  brouwer      11185.0  phipps       2406.6
+  E15        i  64.5000  x +0.0733  brouwer       7199.4  phipps       2954.8
+  E15        i  65.0000  x +0.1070  brouwer       4812.2  phipps       3472.7
+  E15        i  66.4000  x +0.1986  brouwer       3485.3  phipps       3437.0
+  E15        i  70.0000  x +0.4151  brouwer       3390.7  phipps       3390.7
+  MOL        i  55.0000  x -0.6449  brouwer      18829.6  phipps      18829.6
+  MOL        i  58.0000  x -0.4041  brouwer      18474.8  phipps      18474.8
+  MOL        i  60.0000  x -0.2500  brouwer      18620.6  phipps      18594.3
+  MOL        i  60.7000  x -0.1975  brouwer      19002.9  phipps      18719.2
+  MOL        i  61.5000  x -0.1384  brouwer      20305.2  phipps      18055.7
+  MOL        i  62.0000  x -0.1020  brouwer      22687.7  phipps      16478.4
+  MOL        i  62.5000  x -0.0661  brouwer      30255.8  phipps      14119.0
+  MOL        i  62.7000  x -0.0518  brouwer      38034.4  phipps      13193.9
+  MOL        i  63.0000  x -0.0305  brouwer      62114.0  phipps      13260.2
+  MOL        i  63.3000  x -0.0094  brouwer          nan  phipps      15130.3
+  MOL        i  63.4349  x -0.0000  brouwer          nan  phipps      16169.7
+  MOL        i  63.6000  x +0.0115  brouwer          nan  phipps      17568.9
+  MOL        i  64.0000  x +0.0392  brouwer          nan  phipps      21216.1
+  MOL        i  64.2000  x +0.0529  brouwer      46107.3  phipps      22973.7
+  MOL        i  64.5000  x +0.0733  brouwer      38336.5  phipps      25278.6
+  MOL        i  65.0000  x +0.1070  brouwer      33029.7  phipps      27908.8
+  MOL        i  66.4000  x +0.1986  brouwer      29992.0  phipps      29793.2
+  MOL        i  70.0000  x +0.4151  brouwer      33116.5  phipps      33116.5
+near 180 deg: classical / mirror [m]
+  LEO e=0.01 i  150.00  classical       2318.7  mirror       2318.5
+  LEO e=0.01 i  160.00  classical       2204.9  mirror       2204.8
+  LEO e=0.01 i  170.00  classical       2085.3  mirror       2085.2
+  LEO e=0.01 i  175.00  classical       2057.0  mirror       2056.5
+  LEO e=0.01 i  178.00  classical       2062.6  mirror       2053.9
+  LEO e=0.01 i  179.00  classical          nan  mirror       2055.7
+  LEO e=0.01 i  179.90  classical          nan  mirror       2058.4
+  LEO e=0.01 i  179.99  classical          nan  mirror       2058.8
+  MOL-like   i  150.00  classical       9553.4  mirror       9553.1
+  MOL-like   i  160.00  classical      10202.3  mirror      10201.7
+  MOL-like   i  170.00  classical      10651.3  mirror      10649.2
+  MOL-like   i  175.00  classical      10781.8  mirror      10773.7
+  MOL-like   i  178.00  classical      33369.7  mirror      10811.7
+  MOL-like   i  179.00  classical          nan  mirror      10817.9
+  MOL-like   i  179.90  classical          nan  mirror      10820.7
+  MOL-like   i  179.99  classical          nan  mirror      10820.8

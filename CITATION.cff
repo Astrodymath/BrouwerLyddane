@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BrouwerLyddane: Brouwer–Lyddane mean and osculating elements for MATLAB, generated from scratch"
+version: "1.2"
+date-released: 2026-11-29
+authors:
+  - family-names: Martinusi
+    given-names: Vladimir
+    affiliation: "Technion – Israel Institute of Technology, Faculty of Aerospace Engineering"
+repository-code: "https://github.com/Astrodymath/BrouwerLyddane"
+license:
+  - BSD-3-Clause
+  - Apache-2.0   # one file only: check1b/gen/bl_numpy.py (see LICENSE)
+abstract: >-
+  Brouwer's (1959) artificial-satellite theory with Lyddane's (1963) non-singular assembly, for the zonal
+  problem J2 to J5, as a MATLAB toolbox. Every coefficient function is generated symbolically from scratch,
+  twice, by two independent derivations (sympy and Maple) that share no code. The release ships the
+  derivations, the generated code, the tests, and two separate checks with their success conditions.
+keywords:
+  - Brouwer
+  - Lyddane
+  - artificial satellite theory
+  - mean elements
+  - osculating elements
+  - zonal harmonics
+  - MATLAB
+  - Maple
+  - sympy

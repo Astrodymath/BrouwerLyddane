@@ -1,0 +1,25 @@
+PASS  1  nothing changed                                                expected SAME got SAME 
+PASS  2  osculating a x (1 + 1e-10), one row                            expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: inputs identical, elements 7-12 via the Cartesian
+PASS  3  osculating M + 1e-9 rad, one row                               expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: inputs identical, elements 7-12 via the Cartesian
+PASS  4  argp + 1 and M - 1 at an osculating e in (0.5, 0.7)            expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: inputs identical, elements 7-12 via the Cartesian
+PASS  5  one rate x (1 + 1e-10)                                         expected DIFF got DIFF | DIFF  tests/vectors/rates_phipps_mirror.csv (numerically: inputs identical, rates relative 1.0e-10)
+PASS  6  an input moved by one ulp                                      expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: inputs DIFFER, elements 7-12 via the Cartesian st
+PASS  7  a valid flag flipped                                           expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_brouwer_classical.csv (numerically: inputs identical, elements 7-12 via the Carte
+PASS  8  a row of elements made NaN                                     expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: NaN patterns differ)
+PASS  9  Kepler E + 1e-11                                               expected DIFF got DIFF | DIFF  tests/vectors/kepler.csv (numerically: inputs identical, E 1.0e-11 (absolute for |E| <= 1 rad, relative 
+PASS 10  two extra osc2mean iterations                                  expected DIFF got DIFF | DIFF  tests/vectors/osc2mean_phipps_mirror.csv (numerically: elements 1-6 via the Cartesian state 0.0e+00 (120
+PASS 11  one extra osc2mean iteration (allowed)                         expected NEAR got NEAR | NEAR  tests/vectors/osc2mean_phipps_mirror.csv (numerically: elements 1-6 via the Cartesian state 0.0e+00 (120
+PASS 12  raan + 2 pi (allowed: same orbit)                              expected NEAR got NEAR | NEAR  tests/vectors/mean2osc_phipps_mirror.csv (numerically: inputs identical, elements 7-12 via the Cartesian
+PASS 13  argp + 0.5, M - 0.5 at mean e < 1e-15 (allowed: undefined split) expected NEAR got NEAR | NEAR  tests/vectors/osc2mean_phipps_mirror.csv (numerically: elements 1-6 via the Cartesian state 0.0e+00 (120
+PASS 14  a vector not regenerated (file deleted)                        expected DIFF got DIFF | DIFF  tests/vectors/kepler.csv (numerically: not regenerated (the shipped file was not reproduced))
+PASS 15  a ref30 file not regenerated (file deleted)                    expected DIFF got DIFF | DIFF  ref30_*.csv: 12 regenerated and 13 shipped files, 13 expected
+PASS 16  a sy_*.m file not regenerated (file deleted)                   expected DIFF got DIFF | DIFF  sy_*.m: 18 regenerated and 19 shipped files, 19 expected
+PASS 17  an extra regenerated vector                                    expected DIFF got DIFF | DIFF  tests/vectors/extra.csv (numerically: no shipped file)
+PASS 18  osculating a -> -a                                             expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: elements 7-12, regenerated file, row 6: not an el
+PASS 19  osculating a -> +Inf                                           expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: Inf in the regenerated file)
+PASS 20  osculating e -> +Inf                                           expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: Inf in the regenerated file)
+PASS 21  osculating e -> 1.5 (crashed the rc9 comparison)               expected DIFF got DIFF | DIFF  tests/vectors/mean2osc_phipps_mirror.csv (numerically: elements 7-12, regenerated file, row 6: not an el
+PASS 22  mean a -> -a (osc2mean)                                        expected DIFF got DIFF | DIFF  tests/vectors/osc2mean_phipps_mirror.csv (numerically: elements 7-12, regenerated file, row 5: not an el
+PASS 23  mean raan -> -Inf (osc2mean)                                   expected DIFF got DIFF | DIFF  tests/vectors/osc2mean_phipps_mirror.csv (numerically: Inf in the regenerated file)
+
+controls_compare: 23 of 23 controls give the expected verdict

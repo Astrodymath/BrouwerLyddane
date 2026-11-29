@@ -1,0 +1,33 @@
+Table 1. phipps against brouwer
+i [deg]                         50        55        58        60        62        63   63.4349        64        66      66.7        70        73        75
+  |T2 x - 1|              0.00e+00  0.00e+00  8.11e-08  1.93e-03  3.53e-01  9.11e-01  1.00e+00  8.58e-01  5.04e-02  8.74e-03  3.28e-08  5.77e-15  1.11e-16
+  |dT2/dc / (10c/x^2) - 1|  0.00e+00  1.11e-16  2.73e-06  2.61e-02  1.09e+00  1.08e+00  1.00e+00  1.12e+00  3.52e-01  9.16e-02  1.16e-06  3.84e-13  0.00e+00
+  a  7000 e 0.01 pos.      0.00e+00  0.00e+00  2.89e-08  7.24e-04  1.83e-01       nan       nan       nan  4.76e-02  6.05e-03  1.20e-08  1.59e-12  0.00e+00
+  a  8000 e 0.15 pos.      0.00e+00  0.00e+00  3.25e-07  6.72e-03  8.13e-01       nan       nan       nan  2.50e-01  4.40e-02  1.24e-07  1.69e-12  0.00e+00
+  a 26600 e 0.74 pos.      0.00e+00  0.00e+00  9.59e-07  1.59e-02  1.01e+00       nan       nan       nan  3.20e-01  7.63e-02  4.26e-07  1.77e-12  0.00e+00
+  pos.: max |r_phipps - r_brouwer| / max |r_osc - r_mean| over 200 angle sets (nan: inside |x| < 0.05)
+
+Table 2. phipps: the package against Orekit (bl_numpy.py, t2 = phipps)
+largest |r_package - r_orekit| over 200 angle sets, equal mean elements, J2-J5 [m]
+i [deg]                  50         55         58         60         62         63      63.43         64         66       66.7         70         73         75
+a  7000 e 0.01
+  'phipps'        2.866e-08   2.75e-08  0.0004502      9.932       1405       3137       3435       3122      234.9       41.5  0.0001477  2.764e-08  2.648e-08
+  'brouwer'         2.9e-08    2.8e-08    2.9e-08    2.9e-08    2.5e-08    2.9e-08        nan    5.3e-08    5.1e-08    3.1e-08      3e-08    2.8e-08    2.6e-08
+a  8000 e 0.15
+  'phipps'        4.834e-08  3.559e-08   0.005586      121.9  1.553e+04  3.132e+04   3.46e+04  3.356e+04       2936      524.8   0.001888  3.755e-08  3.015e-08
+  'brouwer'         4.8e-08    3.6e-08    3.4e-08    3.7e-08    3.5e-08    3.8e-08        nan    3.3e-08    5.8e-08    3.6e-08    4.5e-08    3.4e-08      3e-08
+a 26600 e 0.74
+  'phipps'        1.567e-07  1.728e-07    0.05365       1169  1.487e+05  2.996e+05  3.311e+05  3.212e+05   2.81e+04       5022    0.01805  1.983e-07  1.694e-07
+  'brouwer'         1.6e-07    1.7e-07    1.7e-07    1.8e-07    1.5e-07    1.7e-07        nan    1.4e-07    1.5e-07    2.7e-07    1.8e-07      2e-07    1.7e-07
+
+Table 4. one-day accuracy from an osculating start, worst of 8 angle sets [km]
+i [deg]                           60        62        63   63.4349        64        66
+  a  7000 e 0.01  package        2.77      3.74      3.33      2.69      1.74      2.78
+               Orekit           2.77      3.40      2.55      1.84      2.27      2.81
+  a  8000 e 0.15  package        2.49      2.29      3.67      3.52      2.42      3.53
+               Orekit           2.49      2.63      2.11      1.91      2.88      3.59
+  a 26600 e 0.74  package       18.59     16.48     13.26     16.17     21.22     29.62
+               Orekit          18.62     19.35     17.88     21.23     25.76     29.94
+
+'brouwer' rows = table 3, the control: with Brouwer's divisor the two codes implement the same map and
+agree to rounding. nan: |1 - 5 cos^2 i| < 1e-3, no Brouwer value.

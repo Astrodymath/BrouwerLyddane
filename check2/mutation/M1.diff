@@ -1,0 +1,9 @@
+diff -ru BrouwerLyddane/private/sy_sp_da.m BrouwerLyddane_M1/BrouwerLyddane/private/sy_sp_da.m
+--- BrouwerLyddane/private/sy_sp_da.m	2026-11-25 05:29:02.898470545 +0000
++++ BrouwerLyddane_M1/BrouwerLyddane/private/sy_sp_da.m	2026-11-25 08:10:27.678591032 +0000
+@@ -30,4 +30,5 @@
+ x26 = x10.*x25;
+ x27 = x18.*x25;
+ y = J2.*(-e.*x2 - x0.*x3 + x0 - x12.*x5 + x12 - x14.*x17 + x14.*x6 + x14.*x8 - 6*x14 + x16.*x21 - 2*x16 - x17 - x19.*x5 + x19 - x20.*x5 + x20 + x21.*(eta.*x3 - eta + 1) - x23.*x5 + x23 - x24.*x5 + x24 - x26.*x5 + x26 - x27.*x5 + x27 + x4.*x6 + x8 - 2)./(4*a.*eta.^6);
++y = 1.01*y;   % MUTANT M1
+ end

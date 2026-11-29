@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Worksheet>
+<Version major="2026" minor="2"/>
+<Label-Scheme value="2" prefix=""/>
+<View-Properties presentation="true" autoexpanding_sections="true" editable="true">
+<Hide name="Group Range"/>
+</View-Properties>
+<Styles>
+<Font name="Heading 1" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Warning" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="2D Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Line Printed Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Heading 2" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="16" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Maple Output" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Diagnostic" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[40,120,40]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Maple Input" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[120,0,14]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Text Output" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[0,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="2D Math" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Maple Plot" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="2D Input" background="[255,255,255]" bold="false" executable="true" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Error" background="[255,255,255]" bold="false" executable="false" family="Courier New" foreground="[255,0,255]" italic="false" opaque="false" readonly="true" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Title" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="18" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Text" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Normal" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Maple Input Placeholder" background="[255,255,255]" bold="true" executable="true" family="Courier New" foreground="[200,0,200]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="true"/>
+<Font name="Equation Label" background="[255,255,255]" bold="true" executable="false" family="Times New Roman" foreground="[0,0,0]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="false" strikethrough="false" placeholder="false"/>
+<Font name="Hyperlink" background="[255,255,255]" bold="false" executable="false" family="Times New Roman" foreground="[0,128,128]" italic="false" opaque="false" readonly="false" size="12" subscript="false" superscript="false" underline="true" strikethrough="false" placeholder="false"/>
+<Layout name="Heading 1" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="4" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Warning" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Line Printed Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Heading 2" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="8" spacebelow="2" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Output" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.3" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Diagnostic" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="any" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Text Output" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="newline" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Maple Plot" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Error" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Title" alignment="centred" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="12" spacebelow="12" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+<Layout name="Normal" alignment="left" bullet="none" firstindent="0" leftmargin="0" rightmargin="0" linespacing="0.0" spaceabove="0" spacebelow="0" linebreak="space" pagebreak-before="false" initial="0" bulletsuffix=""/>
+</Styles>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L1" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Title" layout="Title">BROUWER–LYDDANE VALIDATION: CANONICAL TOOLS</Text-field>
+</Input>
+</Group></Presentation-Block>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L2" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Title">The canonical tools of the Poisson brackets processor (polar-nodal seed) applied to the BrouwerLyddane package: canonicity of the Delaunay variables, and the derivative operators of BL_lib.mpl as Poisson brackets.</Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="false" width="100%" captionalignment="1" showinput="true" captionposition="0" id="Table1" alignment="left" randomized="false" labelreference="L14" showgroup="true" order="row"><Table-Column weight="100" separator="true"></Table-Column><Table-Column weight="100" separator="true"></Table-Column><Table-Column weight="100" separator="true"></Table-Column><Table-Column weight="100" separator="true"></Table-Column><Table-Row align="top" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[76,2,0]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L3" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font size="16" bold="true" foreground="[255,255,153]" family="Linux Biolinum G">Dr. Vlad Martinusi, Technion</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[76,2,0]" rowspan="1" backgroundstyle="1" columnspan="2"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L4" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" alignment="centred" layout="Normal"><Font size="16" bold="true" foreground="[255,255,153]" family="Linux Biolinum G">Supplementary material to: the BrouwerLyddane package, Brouwer–Lyddane theory derived from scratch (paper in preparation)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[76,2,0]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L5" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" alignment="centred" layout="Normal"><Font size="16" bold="true" foreground="[255,255,153]" family="Linux Biolinum G">2026</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell></Table-Row><Table-Row align="top" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[0,0,128]" rowspan="1" backgroundstyle="1" columnspan="4"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L6" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Heading 1" alignment="centred" layout="Heading 1"><Font opaque="false" size="48" background="[255,255,255]" foreground="[255,255,255]" family="Linux Biolinum G">Brouwer–Lyddane Validation</Font></Text-field>
+</Input>
+</Group></Presentation-Block><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L7" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Heading 1" alignment="centred" layout="Heading 1"><Font opaque="false" size="48" background="[255,255,255]" foreground="[255,255,255]" family="Linux Biolinum G">Canonical Tools and the Delaunay Seed</Font></Text-field>
+</Input>
+</Group></Presentation-Block><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L8" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Heading 2" alignment="centred" layout="Heading 2"><Font size="22" foreground="[255,255,153]">Maple version: 2026.2</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell></Table-Row><Table-Row align="top" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[212,212,212]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L9" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font bold="true" foreground="[128,0,0]" family="Linux Biolinum G">Reference variables:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[212,212,212]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L10" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font bold="true" foreground="[0,0,128]" family="Linux Biolinum G">Polar-Nodal (Whittaker)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[212,212,212]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L11" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font bold="true" foreground="[128,0,0]" family="Linux Biolinum G">Stage:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[212,212,212]" rowspan="1" backgroundstyle="1" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L12" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font bold="true" foreground="[0,0,128]" family="Linux Biolinum G">Canonical tools and the Delaunay seed</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell></Table-Row><Table-Row align="top" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[212,212,212]" rowspan="1" backgroundstyle="1" columnspan="4"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L13" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"><Font bold="true">Copyright (c) 2026 Vladimir Martinusi</Font>. Part of the BrouwerLyddane package, BSD 3-Clause License (see LICENSE). Generated by maple/make_mw.py from the worksheet source BL_0_canonical.mpl, which is the reference: run that file to reproduce every result. <Font bold="true">It is provided as is, without warranty of any kind</Font>.</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell></Table-Row></Table>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Preamble" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table2" alignment="left" randomized="false" labelreference="L21" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L15" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Initialize worksheet</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L16" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">restart;</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L17" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Keep e a name (not the exponential) in 2-D math</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L18" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">local e:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L19" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Hide assumptions and warnings</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L20" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">interface(showassumed = 0): interface(warnlevel = 0):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L22" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Assumptions" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table3" alignment="left" randomized="false" labelreference="L38" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L23" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Radial distance positive (true)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L24" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; r):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L25" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Gravitational parameter positive (true)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L26" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; mu):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L27" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Radial velocity positive (false; required for simplification purposes)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L28" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; R):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L29" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Projection of the angular momentum (true for 0 &lt; i &lt; 90 deg)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L30" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; N, N &lt; Theta):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L31" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Argument of latitude (false; required for simplification purposes)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L32" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; theta, theta &lt; Pi/2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L33" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Right ascension of the ascending node (false; required for simplification purposes)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L34" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">assume(0 &lt; nu, nu &lt; Pi/2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L35" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Comment</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L36" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Simplification aids. The assumptions on R, theta and nu are not physical restrictions: every identity checked</Text-field>
+</Input>
+</Group></Presentation-Block><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L37" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">below is between analytic functions, so it holds on the whole connected domain once it holds on this open set.</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L39" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Maple Functions Shortcuts (My Aliases)" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table4" alignment="left" randomized="false" labelreference="L48" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L40" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Matrix Norm</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L41" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">alias(MN = simplify@LinearAlgebra:-MatrixNorm):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L42" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Identity Matrix</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L43" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">alias(Id = simplify@LinearAlgebra:-IdentityMatrix):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L44" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Kronecker Product</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L45" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">alias(KP = simplify@LinearAlgebra:-KroneckerProduct):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L46" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Simplify</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L47" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">alias(sw = simplify):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L49" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Own Defined Functions" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table5" alignment="left" randomized="false" labelreference="L55" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L50" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Size of a Vector</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L51" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">size := a -&gt; numelems(convert(a, list)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L52" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Verdict of a check: a PASS or FAIL line, counted</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L53" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">npass := 0: nfail := 0:</Text-field>
+</Input>
+</Group><Group labelreference="L54" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK := proc(label::string, ok::boolean) global npass, nfail;
+  if ok then npass := npass + 1; printf("PASS  %s\n", label) else nfail := nfail + 1; printf("FAIL  %s\n", label) end if;
+end proc:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L56" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Define The Stage (Reference Canonical Variables: Polar-nodal)" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table6" alignment="left" randomized="false" labelreference="L61" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L57" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Polar-Nodal Variables:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L58" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">Xi := [r, theta, nu, R, Theta, N]:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L59" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Compute dimension of configuration space</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L60" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">nd := floor(0.5*size(Xi)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L62" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Define the manipulation tools: Poisson Brackets" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table7" alignment="left" randomized="false" labelreference="L71" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L63" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Poisson brackets:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L64" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">PB := (a, b) -&gt; add(diff(a, Xi[i])*diff(b, Xi[nd + i]) - diff(a, Xi[nd + i])*diff(b, Xi[i]), i = 1 .. nd):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L65" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Jacobian Matrix:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L66" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">JAC := (a, b) -&gt; Matrix(size(a), size(b), (i, j) -&gt; diff(a[i], b[j])):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L67" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Poisson Matrix:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L68" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">PM := (a, b) -&gt; Matrix(size(a), size(b), (i, j) -&gt; PB(a[i], b[j])):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L69" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The standard symplectic matrix:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L70" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">JS := KP(Matrix([[0, 1], [-1, 0]]), Id(nd)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L72" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Construct: Classical Orbital Elements" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table8" alignment="left" randomized="false" labelreference="L92" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="175" separator="true"></Table-Column><Table-Column weight="175" separator="true"></Table-Column><Table-Column weight="175" separator="true"></Table-Column><Table-Column weight="175" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L73" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The parameter (semilatus rectum):</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="4"><Group labelreference="L74" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">p := Theta^2/mu:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L75" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The cosine and sine of the inclination:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L76" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">c := N/Theta:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="3"><Group labelreference="L77" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">s := sqrt(1 - c^2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L78" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Eccentricity and related functions:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L79" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">kappa := Theta^2/(mu*r) - 1:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L80" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">sigma := Theta*R/mu:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L81" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">e := sqrt(kappa^2 + sigma^2):</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L82" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">eta := sqrt(1 - e^2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L83" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The semimajor axis (elliptic case):</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="4"><Group labelreference="L84" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">a := p/(1 - e^2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L85" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">True and eccentric anomalies:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L86" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">f := arctan(sigma, kappa):</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="3"><Group labelreference="L87" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">E := arctan(eta*sigma, e^2 + kappa):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L88" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The argument of perigee:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="4"><Group labelreference="L89" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">g := theta - f:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L90" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The mean anomaly:</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="4"><Group labelreference="L91" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">M := E - e*sin(E):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L93" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Construct: Delaunay Variables" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table9" alignment="left" randomized="false" labelreference="L108" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L94" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Mean anomaly</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L95" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">l := M:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L96" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">1st Momentum (from the energy: a = 1/(2/r - v^2/mu))</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L97" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">L := mu/sqrt(2*mu/r - R^2 - Theta^2/r^2):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L98" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Argument of perigee</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L99" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">g := theta - f:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L100" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">2nd Momentum</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L101" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">G := Theta:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L102" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">RAAN</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L103" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">h := nu:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L104" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">3rd Momentum</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L105" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">H := N:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L106" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Delaunay vector</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L107" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">DEL := Vector([l, g, h, L, G, H]):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L109" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Validate: Canonicity of the Delaunay Variables" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table10" alignment="left" randomized="false" labelreference="L118" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L110" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Poisson matrix {DEL, DEL} minus the symplectic matrix</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L111" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CAN := MN(sw(PM(DEL, DEL) - JS));</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L112" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Verdict (symbolic)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L113" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK("{DEL, DEL} = JS (symbolic)", evalb(CAN = 0)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L114" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">A point of the domain (e = 0.228, i = 72.4 deg), mu = 1</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L115" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">PT := [r = 7/5, theta = 3/7, nu = 2/9, R = 1/6, Theta = 11/10, N = 1/3, mu = 1]:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L116" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Verdict (40 digits at the point, independent of the simplifier)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L117" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK("{DEL, DEL} = JS (40 digits at the point)",
+    evalb(LinearAlgebra:-MatrixNorm(map(t -&gt; evalf[40](eval(t, PT)), PM(DEL, DEL) - JS)) &lt; 1e-30)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L119" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Prepare: the BL_lib symbols as functions of the polar-nodal variables" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table11" alignment="left" randomized="false" labelreference="L126" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L120" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The eight independent symbols of BL_lib, in polar-nodal variables</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L121" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">toPN := ['L' = L, 'e' = e, 'c' = c, 'eta' = eta, 'sI' = s, 'f' = f, 'g' = g, 'l' = l]:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L122" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The Delaunay variables kept for the brackets</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L123" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">lPN := l: gPN := g: hPN := h: LPN := L: GPN := G:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L124" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Free the BL_lib symbols (BL_lib differentiates with respect to them)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,204,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L125" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">unassign('L', 'e', 'c', 'eta', 'f', 'g', 'l'):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L127" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="The chain-rule operators of BL_lib.mpl (verbatim)" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table12" alignment="left" randomized="false" labelreference="L148" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="350" separator="true"></Table-Column><Table-Column weight="350" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L128" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">a/r times eta^2</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L129" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">rho := 1 + e*cos(f):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L130" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Partial derivatives at fixed f (eta = sqrt(1 - e^2), sI = sqrt(1 - c^2) kept as symbols)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L131" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">Pe := X -&gt; diff(X, e) - e/eta*diff(X, eta):</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L132" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">Pc := X -&gt; diff(X, c) - c/sI*diff(X, sI) + Tcp*diff(X, Tc):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L133" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">df/dl and df/de at fixed l (Brouwer 1959, eq. 5)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L134" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">fl := rho^2/eta^3:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L135" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">fe := sin(f)*(2 + e*cos(f))/eta^2:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L136" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/dl at fixed L, G, H, g</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L137" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">Dl := X -&gt; diff(X, l) + fl*diff(X, f):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L138" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/de at fixed l (and c)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L139" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">De := X -&gt; Pe(X) + fe*diff(X, f):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L140" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/dL at fixed G, H, l, g</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L141" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">DL := X -&gt; diff(X, L) + eta^2/(e*L)*De(X):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L142" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/dG at fixed L, H, l, g</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L143" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">DG := X -&gt; -eta/(e*L)*De(X) - c/(L*eta)*Pc(X):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L144" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/dH at fixed L, G, l, g</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L145" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">DH := X -&gt; Pc(X)/(L*eta):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L146" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">d/dg</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,153]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L147" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">Dg := X -&gt; diff(X, g):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L149" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Validate: the BL_lib operators are Poisson brackets with the Delaunay variables" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table13" alignment="left" randomized="false" labelreference="L169" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="350" separator="true"></Table-Column><Table-Column weight="350" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L150" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">The eight symbols and their polar-nodal values</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L151" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">BLs := [L, e, c, eta, sI, f, g, l]:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L152" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">BLv := eval(BLs, toPN):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L153" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Operators and the brackets they must equal</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L154" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">OPS := [Dl, Dg, DL, DG, DH]:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L155" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">BRK := [x -&gt; PB(x, LPN), x -&gt; PB(x, GPN), x -&gt; PB(lPN, x), x -&gt; PB(gPN, x), x -&gt; PB(hPN, x)]:</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L156" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Residuals: rows Dl, Dg, DL, DG, DH; columns L, e, c, eta, sI, f, g, l</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L157" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">RES := Matrix(5, 8, (i, j) -&gt; eval(OPS[i](BLs[j]), toPN) - BRK[i](BLv[j])):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L158" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Simplified: the zero matrix</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L159" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">RESs := sw(RES);</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L160" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Verdict (symbolic)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L161" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK("BL_lib operators = Poisson brackets with the Delaunay variables (symbolic)", evalb(MN(RESs) = 0)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L162" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Verdict (40 digits at the point, independent of the simplifier)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L163" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK("BL_lib operators = Poisson brackets with the Delaunay variables (40 digits at the point)",
+    evalb(LinearAlgebra:-MatrixNorm(map(t -&gt; evalf[40](eval(t, PT)), RES)) &lt; 1e-30)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L164" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Negative control: df/de with the wrong sign of e cos f</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L165" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">feW := sin(f)*(2 - e*cos(f))/eta^2:</Text-field>
+</Input>
+</Group></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="1"><Group labelreference="L166" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">DLW := X -&gt; diff(X, L) + eta^2/(e*L)*(Pe(X) + feW*diff(X, f)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L167" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" bold="true" size="14" layout="Normal"><Font opaque="true" size="14" bold="true">Verdict (the wrong operator must be seen)</Font></Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[204,255,204]" rowspan="1" backgroundstyle="1" columnspan="2"><Group labelreference="L168" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">CHK("negative control: a wrong df/de is seen (40 digits at the point)",
+    evalb(abs(evalf[40](eval(eval(DLW(f), toPN) - PB(lPN, eval(f, toPN)), PT))) &gt; 1e-10)):</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L170" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+<Table cellmargin="5" visible="true" editable="true" exterior="all" pagebreak="cell" showlabel="true" title="Summary" plotalignlists="" hiddenborderdisplay="worksheet" interior="group" postexecute="insert" drawcaption="false" drawtitle="true" width="99.5%" captionalignment="1" showinput="true" captionposition="0" id="Table14" alignment="left" randomized="false" labelreference="L174" showgroup="true" order="row"><Table-Column weight="300" separator="true"></Table-Column><Table-Column weight="700" separator="true"></Table-Column><Table-Row align="center" separator="true"><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L171" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal">Checks passed and failed (expected: 5 PASS, 0 FAIL)</Text-field>
+</Input>
+</Group></Presentation-Block></Table-Cell><Table-Cell padding="5" visible="true" fillcolor="[255,255,255]" rowspan="1" backgroundstyle="0" columnspan="1"><Group labelreference="L172" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">printf("\nBL_0: %d PASS, %d FAIL\n", npass, nfail);</Text-field>
+</Input>
+</Group><Group labelreference="L173" drawlabel="true">
+<Input><Text-field prompt="&gt; " style="Maple Input" layout="Normal">if nfail &gt; 0 then printf("*** BL_0 HAS FAILURES ***\n") end if;</Text-field>
+</Input>
+</Group></Table-Cell></Table-Row></Table>
+<Presentation-Block>
+<Group view="presentation" inline-output="false" labelreference="L175" drawlabel="true" applyint="true" applyrational="true" applyexponent="false">
+<Input><Text-field style="Text" layout="Normal"></Text-field>
+</Input>
+</Group></Presentation-Block>
+</Worksheet>

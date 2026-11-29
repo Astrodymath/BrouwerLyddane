@@ -1,0 +1,97 @@
+BrouwerLyddane check 1B, 2026-11-29_0535
+MATLAB/Octave version 26.2.0.3433840 (R2026b) Update 1, PCWIN64
+package: <folder>\BrouwerLyddane
+coefficient functions: maple
+
+ID     item                                                                                               value   tolerance  result
+C1.1   mean2osc vs bl_numpy (independent), brouwer/classical, 1470 states, rel. state                 7.792e-15     1.0e-12  PASS
+C1.2   same, max position difference [km] (|r| up to 95 000 km)                                       2.423e-10     1.0e-08  PASS
+C2.1   mean2osc phipps/mirror, i sweeps 55-75, 105-125 deg (1604 states), rel. state                  1.821e-15     1.0e-12  PASS
+C2.2   same, number of non-finite outputs                                                             0.000e+00     0.0e+00  PASS
+C2.3   no jump along the sweeps (local 2nd-difference ratio; smooth = 1.1)                            1.170e+00     1.5e+00  PASS
+   C3 table: max position error over 1 day vs the numerical truth [m]
+   orbit option          J2-J5           J2         J2/2    ratio
+   LEO   brouwer      1598.676      921.423      229.994    4.006
+   SSO   brouwer      3240.383     3551.125      890.215    3.989
+   LEOe  brouwer      1866.936      407.578      101.708    4.007
+   EQ    brouwer      1883.190     1834.864      457.269    4.013
+   GNSS  brouwer        14.741        2.987        0.747    4.000
+   GEO   brouwer         1.210        0.666        0.167    4.000
+   GTO   brouwer     19412.454    16632.940     4181.377    3.978
+   MOL   phipps      15890.655    29011.292     7355.242    3.944
+   TUN   phipps          8.475        4.643        1.161    4.000
+   HEO   brouwer       167.073     1197.427      299.354    4.000
+C3.1   BL trajectories (osc2mean + propagate, 400 epochs, 30 runs) vs Python mirror [km]              3.025e-10     1.0e-06  PASS
+C3.2   max position error vs truth, MATLAB minus Python value [m]                                     2.922e-07     1.0e-03  PASS
+C3.3   J2-halving ratio, max over the 10 orbits of |ratio - 4| (2nd-order truncation)                 5.570e-02     1.0e-01  PASS
+C3.4   truth itself: MATLAB ode113 vs Python DOP853 (30 runs, 1 day) [km]                             2.520e-06     1.0e-05  PASS
+C4.1   osc2mean vs Python mirror, phipps/mirror, 463 states, rel. state                               1.611e-14     1.0e-11  PASS
+C4.2   round trip osc -> mean -> osc, phipps/mirror, 463 states, rel. state                           1.629e-14     1.0e-12  PASS
+C4.3   iterations, maximum (phipps/mirror, 463 states)                                                8.000e+00     1.5e+01  PASS
+C4.4   rows not converged to tol (status 2) (phipps/mirror, 463 states)                               0.000e+00     0.0e+00  PASS
+       iterations mean 4.40, max 8; Python mirror max 8; |MATLAB - Python| max 0; status 1 rows: 0
+C4.5   osc2mean vs Python mirror, brouwer/classical, 397 states, rel. state                           1.611e-14     1.0e-11  PASS
+C4.6   round trip osc -> mean -> osc, brouwer/classical, 397 states, rel. state                       1.629e-14     1.0e-12  PASS
+C4.7   iterations, maximum (brouwer/classical, 397 states)                                            7.000e+00     1.5e+01  PASS
+C4.8   rows not converged to tol (status 2) (brouwer/classical, 397 states)                           0.000e+00     0.0e+00  PASS
+       iterations mean 4.49, max 7; Python mirror max 6; |MATLAB - Python| max 1; status 1 rows: 0
+C5.1   continuity at e = 0: max |dr|/(a de), de = 1e-9 and 1e-11                                      1.768e+00     5.0e+00  PASS
+C5.2   continuity at i = 0: max |dr|/(a di), di = 1e-9 and 1e-11                                      1.245e+00     5.0e+00  PASS
+C5.3   continuity at e = i = 0 together: max |dr|/(a de), e and i moved together                      1.564e+00     5.0e+00  PASS
+C5.4   M -> M + 2 pi k (k = -5,-1,1,5): same position [km]                                            3.743e-10     1.0e-08  PASS
+C5.5   M -> M + 2 pi k: output M shifted by exactly 2 pi k (revolution kept) [rad]                    3.553e-15     1.0e-12  PASS
+C5.6   raan -> raan + d equals rotation by d about z [km]                                             6.498e-11     1.0e-08  PASS
+C5.7   mirror vs classical agree through 1st order (48 states, 95-170 deg): |ratio - 4|               2.200e-03     5.0e-02  PASS
+       (information) largest J2-J5 map difference mirror vs classical: 0.676 km at i = 170 deg
+C5.8   i = 180 deg exactly (mirror): non-finite outputs                                               0.000e+00     0.0e+00  PASS
+C5.9   continuity at i = 180 deg (mirror): max |dr|/(a di), di = -1e-9 and -1e-11                     1.245e+00     5.0e+00  PASS
+C5.10  Phipps: continuity at the exact critical inclinations 63.43, 116.57 deg: max |dr|/(a di)       1.243e+00     5.0e+00  PASS
+C5.11  Phipps vs Brouwer away from the band (i < 55.4, 73.8-106.2, > 124.6 deg): max |d element|      0.000e+00     0.0e+00  PASS
+C5.12  weak field (J2 = 1e-8, 2e-8, J3..J5 = 0): osc - mean linear in J2, |ratio - 2|                 1.096e-06     1.0e-04  PASS
+C6.1   invalid inputs raise the documented error identifier (62 cases): mismatches                    0.000e+00     0.0e+00  PASS
+C6.2   onfail = flag: bad row NaN, status 2, message set (1 = no)                                     0.000e+00     0.0e+00  PASS
+C6.3   onfail = flag: the other rows identical to a clean call (1 = no)                               0.000e+00     0.0e+00  PASS
+C6.4   MATLAB strings as option names, values and edited fields: same results (1 = no)                0.000e+00     0.0e+00  PASS
+C7.1   secular rates vs bl_numpy (independent), 400 states: max |d rate| / n0                         2.216e-16     1.0e-14  PASS
+C7.2   dargp/dt, draan/dt relative to the larger of the two in each row (pure perturbation rates)     1.252e-15     1.0e-12  PASS
+C7.3   rates, mirror vs classical for i > 90 deg: max |d rate| / n0                                   6.391e-18     1.0e-15  PASS
+C7.4   rates from N-by-6 input identical to N-by-3 input                                              0.000e+00     0.0e+00  PASS
+C8.1   Kepler residual |E - e sin E - M|/max(1,|M|), 56154 (M,e) pairs                                4.039e-16     1.8e-15  PASS
+C8.2   E(M = 0) = 0 exactly for every e                                                               0.000e+00     0.0e+00  PASS
+C8.3   odd symmetry E(-M) = -E(M), |M| < pi [rad]                                                     0.000e+00     8.9e-16  PASS
+C8.4   E increasing in M on [-pi, pi] for every e: violations                                         0.000e+00     0.0e+00  PASS
+C8.5   revolution count kept: E(M + 14 pi) - E(M) - 14 pi [rad]                                       7.105e-15     1.4e-14  PASS
+C9.1   mean2osc: batch (200 rows) identical to row by row                                             0.000e+00     0.0e+00  PASS
+C9.2   osc2mean: batch (50 rows) identical to row by row                                              0.000e+00     0.0e+00  PASS
+C9.3   bl_coe2rv vs Python (300 states, e = 0..0.99, i = 0..pi, |M| < 20): rel. state                 1.811e-15     1.0e-13  PASS
+C9.4   bl_rv2coe then bl_coe2rv returns the state (non-degenerate rows): rel. state                   3.852e-14     1.0e-12  PASS
+C9.5   same for e = 0 or i = 0, pi rows (angles undefined, state must still return): rel. state       3.053e-15     1.0e-12  PASS
+C9.6   bl_propagate: sizes 11x6, 11x3, 11x3 for row and column t, same values (1 = no)                0.000e+00     0.0e+00  PASS
+C10.1  propagate at t = 0 identical to mean2osc(mean0)                                                0.000e+00     0.0e+00  PASS
+C10.2  propagate identical to mean2osc(mean0 + rates*t), 101 epochs over 10 days                      0.000e+00     0.0e+00  PASS
+C10.3  r, v returned by propagate identical to bl_coe2rv(osc)                                         0.000e+00     0.0e+00  PASS
+C10.4  propagate 1000 days: finite (1 = no)                                                           0.000e+00     0.0e+00  PASS
+C11.1  Maple vs sympy functions, phipps/mirror, 1604 states through the critical band: rel. state     1.305e-15     1.0e-10  PASS
+C11.2  Maple vs sympy functions, brouwer/classical, 1470 states: rel. state                           5.199e-15     1.0e-10  PASS
+C12    timing (information): mean2osc 14.8 us per state, osc2mean 113.8 us per state
+C13.1  warnings fire when expected and only then (13 cases): mismatches                               0.000e+00     0.0e+00  PASS
+C13.2  each warning once per call, with the row count (6 calls of 50 rows): mismatches                0.000e+00     0.0e+00  PASS
+       G1: status 0/1/2 1920/0/0, iterations max 12; G2: status 0/1/2 1534/62/0, iterations max 140
+C14.1  osc2mean phipps/mirror, grids G1 (1920) and G2 (1596 states, e to 0.997 at perigee): rows not solved   0.000e+00     0.0e+00  PASS
+C14.2  same, round trip |dr| / (a eps/(1 - e)), max over both grids                                   2.156e+01     1.0e+03  PASS
+       G1 with the default options: 138 rows not solved, all with osculating i above 175 deg: 138
+C14.3  osc2mean default options, G1: rows not solved outside the documented region (i > 175 deg)      0.000e+00     0.0e+00  PASS
+C15.1  tide zero: J2(zero) - J2(free) - sqrt(5)*4.1736e-9 (IERS 2010 difference) [-]                  1.024e-19     1.0e-18  PASS
+C15.2  tide zero: every other field identical to the default (1 = no)                                 0.000e+00     0.0e+00  PASS
+   C15 table: |r(free) - r(zero)| after 1 day at equal mean elements [m] (bl_options: 4-7 m LEO, 0.05 GNSS, 0.17 GEO)
+   LEO      3.964   (documented  3.964)
+   SSO      6.878   (documented  6.878)
+   LEOe     6.012   (documented  6.012)
+   GNSS     0.051   (documented  0.051)
+   GTO      2.979   (documented  2.979)
+   GEO      0.171   (documented  0.171)
+C15.3  tide zero: one-day effects equal the documented values (6 orbits): max relative deviation      4.389e-03     1.0e-02  PASS
+
+62 of 62 items passed, 4 s.  CHECK 1B PASSED
+log: <folder>\check1b\check1b_log_maple_2026-11-29_0535.txt
+results: <folder>\check1b\check1b_results_maple_2026-11-29_0535.csv

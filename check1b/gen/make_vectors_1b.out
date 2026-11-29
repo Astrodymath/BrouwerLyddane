@@ -1,0 +1,18 @@
+wrote c1_independent.csv                    1470 rows
+wrote c2_phipps_sweep.csv                   1604 rows
+   LEO   err J2-J5   1598.676 m   J2    921.423 m   J2/2    229.994 m   ratio 4.006
+   SSO   err J2-J5   3240.383 m   J2   3551.125 m   J2/2    890.215 m   ratio 3.989
+   LEOe  err J2-J5   1866.936 m   J2    407.578 m   J2/2    101.708 m   ratio 4.007
+   EQ    err J2-J5   1883.190 m   J2   1834.864 m   J2/2    457.269 m   ratio 4.013
+   GNSS  err J2-J5     14.741 m   J2      2.987 m   J2/2      0.747 m   ratio 4.000
+   GEO   err J2-J5      1.210 m   J2      0.666 m   J2/2      0.167 m   ratio 4.000
+   GTO   err J2-J5  19412.454 m   J2  16632.940 m   J2/2   4181.377 m   ratio 3.978
+   MOL   err J2-J5  15890.655 m   J2  29011.292 m   J2/2   7355.242 m   ratio 3.944
+   TUN   err J2-J5      8.475 m   J2      4.643 m   J2/2      1.161 m   ratio 4.000
+   HEO   err J2-J5    167.073 m   J2   1197.427 m   J2/2    299.354 m   ratio 4.000
+wrote c3_truth.csv                            10 rows
+wrote c3_traj.csv                          12000 rows
+wrote c4_osc2mean_phipps_mirror.csv          463 rows
+wrote c4_osc2mean_brouwer_classical.csv      397 rows
+wrote c7_rates.csv                           400 rows
+wrote c9_coe2rv.csv                          300 rows

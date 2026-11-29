@@ -1,0 +1,20 @@
+lp_dI    identical values: 0   max |d|/|y| (pointwise) 1.91e-13   max|d|/max|y| 1.65e-16   finite 1
+lp_de    identical values: 0   max |d|/|y| (pointwise) 6.63e-14   max|d|/max|y| 6.22e-17   finite 1
+lp_dz    identical values: 0   max |d|/|y| (pointwise) 8.61e-12   max|d|/max|y| 1.31e-14   finite 1
+lp_edl   identical values: 0   max |d|/|y| (pointwise) 1.91e-12   max|d|/max|y| 2.02e-16   finite 1
+lp_sdh   identical values: 0   max |d|/|y| (pointwise) 3.97e-14   max|d|/max|y| 2.74e-16   finite 1
+lpp_dI   identical values: 0   max |d|/|y| (pointwise) 5.50e-13   max|d|/max|y| 7.88e-16   finite 1
+lpp_de   identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+lpp_dz   identical values: 0   max |d|/|y| (pointwise) 1.25e-09   max|d|/max|y| 3.32e-15   finite 1
+lpp_edl  identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+lpp_sdh  identical values: 0   max |d|/|y| (pointwise) 4.67e-16   max|d|/max|y| 1.22e-16   finite 1
+sec_dsg  identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+sec_dsh  identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+sec_dsl  identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+sp_dI    identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+sp_da    identical values: 0   max |d|/|y| (pointwise) 3.97e-11   max|d|/max|y| 1.70e-16   finite 1
+sp_de    identical values: 0   max |d|/|y| (pointwise) 4.98e-11   max|d|/max|y| 2.14e-16   finite 1
+sp_dz    identical values: 0   max |d|/|y| (pointwise) 1.25e-11   max|d|/max|y| 2.84e-16   finite 1
+sp_edl   identical values: 0   max |d|/|y| (pointwise) 2.55e-11   max|d|/max|y| 2.64e-16   finite 1
+sp_sdh   identical values: 1   max |d|/|y| (pointwise) 0.00e+00   max|d|/max|y| 0.00e+00   finite 1
+worst max|d|/max|y| = 1.31e-14 (eps = 2.22e-16)

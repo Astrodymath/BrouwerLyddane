@@ -1,0 +1,447 @@
+restart;
+currentdir("<folder>/BrouwerLyddane/maple");
+                     "C:\WINDOWS\system32"
+
+read "BL_run_all.mpl";
+
+==== BL_1: first order (V2bar, W1) ====
+
+                             /   2    \
+                          J2 \3 c  - 1/
+                        - -------------
+                               6    3  
+                            4 L  eta   
+
+PASS  V2bar = -J2 (3c^2-1)/(4 a^3 eta^3)             max |residual| 0.0e+00
+PASS  V2bar: symbols L, e, c, eta, J2 only (no g)    no other symbol
+PASS  secular coefficient c0 = V2bar                 max |residual| 0.0e+00
+
+/     /   2    \                                2               
+|  J2 \3 c  - 1/ (l - f)   J2 e sin(f)   3 J2 sI  sin(2 f + 2 g)
+|- --------------------- + ----------- + -----------------------
+|           6    3             6    3              6    3       
+\        4 L  eta           2 L  eta            8 L  eta        
+
+              2                   2             
+     3 J2 e sI  sin(f)   3 J2 e sI  sin(f + 2 g)
+   - ----------------- + -----------------------
+            6    3                 6    3       
+         4 L  eta               8 L  eta        
+
+            2               \   
+     J2 e sI  sin(2 g + 3 f)|  3
+   + -----------------------| L 
+               6    3       |   
+            8 L  eta        /   
+
+
+PASS  homological equation n W1_l = V2bar - V2       max |residual| 5.0e-53
+PASS  W1                                             -8.94651122441027089703e-05 (rel. diff 5.6e-31)
+PASS  W1 = Brouwer (1959) eq. (15)                   max |residual| 2.0e-53
+
+BL_1: 6 PASS, 0 FAIL  (0.5 s)
+
+
+==== BL_2: second order, von Zeipel ====
+PASS  W1_l from the homological equation             max |residual| 1.2e-52
+averages done (0.0 s)
+PASS  H2* (J2^2 part)                                -1.10857357319809715559e-09 (rel. diff 3.0e-30)
+PASS  <V3>                                           -6.64781675571471743114e-09 (rel. diff 7.8e-31)
+PASS  <V4>                                           -5.02534467143564048609e-10 (rel. diff 7.3e-31)
+PASS  <V5>                                           +1.78534808264034659103e-10 (rel. diff 4.6e-31)
+PASS  H2sec = (1/2Pi) Int H2* dg  (split check)      max |residual| 0.0e+00
+
+       1       /  /    2  4  4        2  4  2               4  4
+- ------------ \3 \5 J2  c  e  - 36 J2  c  e  eta + 105 J4 c  e 
+         9  10                                                  
+  128 eta  L                                                    
+
+          2  4  2        2  2  4        2  4    
+   - 45 J2  c  e  - 18 J2  c  e  + 36 J2  c  eta
+
+          2  2  2              4  2          2  4        2  4
+   + 24 J2  c  e  eta - 35 J4 c  e  - 90 J4 c  e  + 40 J2  c 
+
+          2  2  2       2  4        2  2           2  2    
+   + 26 J2  c  e  + 5 J2  e  - 24 J2  c  eta - 4 J2  e  eta
+
+            4          2  2         4       2  2       2  2
+   - 70 J4 c  + 30 J4 c  e  + 9 J4 e  - 8 J2  c  - 5 J2  e 
+
+         2              2         2       \\
+   + 4 J2  eta + 60 J4 c  - 3 J4 e  - 6 J4//
+
+
+PASS  H2sec                                          -1.38725629067611013611e-09 (rel. diff 3.3e-30)
+PASS  secular rate dsl                               -1.43973683939371003594e-04 (rel. diff 5.0e-32)
+PASS  secular rate dsg                               -1.00667427598674827403e-04 (rel. diff 1.3e-30)
+PASS  secular rate dsh                               -1.50821892412547998552e-04 (rel. diff 1.0e-30)
+PASS  H2sec: symbols L, e, c, eta, J2, J4 only       no other symbol
+PASS  dsl: symbols L, e, c, eta, J2, J4 only         no other symbol
+PASS  dsg: symbols L, e, c, eta, J2, J4 only         no other symbol
+PASS  dsh: symbols L, e, c, eta, J2, J4 only         no other symbol
+PASS  ng = dV2bar/dG: symbols L, e, c, eta, J2 only  no other symbol
+PASS  ng dS*/dg + H2lp = 0                           max |residual| 0.0e+00
+PASS  S*                                             +9.68674341037167587898e-05 (rel. diff 9.9e-32)
+PASS  S* is 2Pi-periodic in g                        max |residual| 0.0e+00
+
+                             /   2    \
+                        3 J2 \5 c  - 1/
+                        ---------------
+                                4  7   
+                           4 eta  L    
+
+
+BL_2: 18 PASS, 0 FAIL  (0.6 s)
+
+
+==== BL_3: Lie-Hori-Deprit ====
+PASS  K1 = <V2>_l                                    max |residual| 0.0e+00
+PASS  Lie homological equation n W_l = V2 - K1       max |residual| 2.3e-53
+PASS  W_Lie = -W1 (von Zeipel)                       max |residual| 1.0e-53
+PASS  V2_g = n d/dl (B_g)  (used in the by-parts step) max |residual| 5.0e-53
+brackets done (0.0 s)
+PASS  K2 (J2^2 part), Lie-Hori-Deprit                -1.10857357319809715559e-09 (rel. diff 3.0e-30)
+PASS  K2 (LHD) = H2* (von Zeipel), identically       max |residual| 1.0e-57
+direct quadrature <1/2{V2+K1,W}> = -1.10857357319809715559e-09, by parts = -1.10857357319809715559e-09, rel. diff 0.0e+00
+PASS  by-parts averaging confirmed by quadrature
+
+BL_3: 7 PASS, 0 FAIL  (0.4 s)
+
+
+==== BL_4: Lyddane quantities, regularization, T-form, Phipps ====
+PASS  SP_da (Brouwer form)                           -1.69335619531065781532e-03 (rel. diff 2.0e-30)
+PASS  SP_de (Brouwer form)                           -5.34356907764415087426e-04 (rel. diff 5.0e-31)
+PASS  SP_edl (Brouwer form)                          +4.22693885223269227248e-04 (rel. diff 1.0e-30)
+PASS  SP_dI (Brouwer form)                           -8.73904187669436034358e-05 (rel. diff 2.0e-31)
+PASS  SP_sdh (Brouwer form)                          -8.88681523566036967120e-05 (rel. diff 2.1e-31)
+PASS  SP_dz (Brouwer form)                           -3.29819483881919376652e-04 (rel. diff 8.3e-31)
+PASS  LP_de (Brouwer form)                           +4.22983053492530969248e-04 (rel. diff 1.1e-31)
+PASS  LP_edl (Brouwer form)                          -2.16347177638700071608e-04 (rel. diff 1.9e-30)
+PASS  LP_dI (Brouwer form)                           -4.93012393601473883572e-05 (rel. diff 1.4e-31)
+PASS  LP_sdh (Brouwer form)                          +8.76696496930600133843e-05 (rel. diff 5.5e-31)
+PASS  LP_dz (Brouwer form)                           +1.67450198758947940020e-04 (rel. diff 2.7e-30)
+regularizing:
+      SP_da      1/e^0 and 1/sinI^0 removed
+      SP_da      0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (26 groups, eta^6 .. eta^6)
+PASS  SP_da (regular form)                           -1.69335619531065781532e-03 (rel. diff 2.0e-30)
+PASS  SP_da regular = Brouwer form                   max |residual| 5.0e-52
+PASS  SP_da regular = Brouwer form, exact            (rational arithmetic, 6 points)
+PASS  SP_da regular at e = 0 and i = 0               min |denominator| 7.4e+00
+PASS  SP_da      eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 3.5e-02
+PASS  SP_da      pole order at e -> 1 measured numerically = 6 (6.0000)
+      SP_de      1/e^1 and 1/sinI^0 removed
+      SP_de      0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (28 groups, eta^2 .. eta^4)
+PASS  SP_de (regular form)                           -5.34356907764415087426e-04 (rel. diff 5.0e-31)
+PASS  SP_de regular = Brouwer form                   max |residual| 4.6e-52
+PASS  SP_de regular = Brouwer form, exact            (rational arithmetic, 6 points)
+PASS  SP_de regular at e = 0 and i = 0               min |denominator| 2.8e+01
+PASS  SP_de      eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 3.5e-02
+PASS  SP_de      pole order at e -> 1 measured numerically = 4 (4.0000)
+      SP_edl     1/e^0 and 1/sinI^0 removed
+      SP_edl     0 factor(s) 1 - e^2 written as eta^2; eta^3 -> eta^3 (22 groups, eta^1 .. eta^3)
+PASS  SP_edl (regular form)                          +4.22693885223269227248e-04 (rel. diff 1.0e-30)
+PASS  SP_edl regular = Brouwer form                  max |residual| 4.0e-53
+PASS  SP_edl regular = Brouwer form, exact           (rational arithmetic, 6 points)
+PASS  SP_edl regular at e = 0 and i = 0              min |denominator| 2.8e+01
+PASS  SP_edl     eta^3 left (pole order 3); coefficient of eta^-3 at e = 1 nonzero: max |.| 1.5e-02
+PASS  SP_edl     pole order at e -> 1 measured numerically = 3 (3.0000)
+      SP_dI      1/e^0 and 1/sinI^0 removed
+      SP_dI      0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (3 groups, eta^4 .. eta^4)
+PASS  SP_dI (regular form)                           -8.73904187669436034358e-05 (rel. diff 2.0e-31)
+PASS  SP_dI regular = Brouwer form                   max |residual| 6.0e-54
+PASS  SP_dI regular = Brouwer form, exact            (rational arithmetic, 6 points)
+PASS  SP_dI regular at e = 0 and i = 0               min |denominator| 1.4e+01
+PASS  SP_dI      eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 1.4e-03
+PASS  SP_dI      pole order at e -> 1 measured numerically = 4 (4.0000)
+      SP_sdh     1/e^0 and 1/sinI^0 removed
+      SP_sdh     0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (6 groups, eta^4 .. eta^4)
+PASS  SP_sdh (regular form)                          -8.88681523566036967120e-05 (rel. diff 2.1e-31)
+PASS  SP_sdh regular = Brouwer form                  max |residual| 6.0e-53
+PASS  SP_sdh regular = Brouwer form, exact           (rational arithmetic, 6 points)
+PASS  SP_sdh regular at e = 0 and i = 0              min |denominator| 1.4e+01
+PASS  SP_sdh     eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 1.4e-02
+PASS  SP_sdh     pole order at e -> 1 measured numerically = 4 (4.0000)
+      SP_dz      1/e^1 and 1/sinI^0 removed
+      SP_dz      0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (40 groups, eta^2 .. eta^4)
+PASS  SP_dz (regular form)                           -3.29819483881919376652e-04 (rel. diff 8.3e-31)
+PASS  SP_dz regular = Brouwer form                   max |residual| 1.4e-52
+PASS  SP_dz regular = Brouwer form, exact            (rational arithmetic, 6 points)
+PASS  SP_dz regular at e = 0 and i = 0               min |denominator| 2.8e+01
+PASS  SP_dz      eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 6.2e-02
+PASS  SP_dz      pole order at e -> 1 measured numerically = 4 (4.0000)
+      LP_de      1/e^0 and 1/sinI^0 removed
+      LP_de      0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (13 groups, eta^0 .. eta^4)
+PASS  LP_de (regular T-form)                         +4.22983053492530969248e-04 (rel. diff 1.1e-31)
+PASS  LP_de regular T-form = Brouwer form            max |residual| 4.0e-53
+PASS  LP_de regular T-form = Brouwer form, exact     (rational arithmetic, 6 points)
+PASS  LP_de regular at e = 0 and i = 0               min |denominator| 6.1e+00
+PASS  LP_de critical divisor only in T               min |denominator| 5.2e+00
+PASS  LP_de      eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 1.8e-05
+PASS  LP_de      pole order at e -> 1 measured numerically = 4 (4.0000)
+      LP_edl     1/e^0 and 1/sinI^0 removed
+      LP_edl     0 factor(s) 1 - e^2 written as eta^2; eta^5 -> eta^3 (13 groups, eta^0 .. eta^3)
+PASS  LP_edl (regular T-form)                        -2.16347177638700071608e-04 (rel. diff 1.9e-30)
+PASS  LP_edl regular T-form = Brouwer form           max |residual| 4.0e-53
+PASS  LP_edl regular T-form = Brouwer form, exact    (rational arithmetic, 6 points)
+PASS  LP_edl regular at e = 0 and i = 0              min |denominator| 6.1e+00
+PASS  LP_edl critical divisor only in T              min |denominator| 5.4e+00
+PASS  LP_edl     eta^3 left (pole order 3); coefficient of eta^-3 at e = 1 nonzero: max |.| 7.2e-05
+PASS  LP_edl     pole order at e -> 1 measured numerically = 3 (3.0000)
+      LP_dI      1/e^0 and 1/sinI^1 removed
+      LP_dI      0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (11 groups, eta^2 .. eta^6)
+PASS  LP_dI (regular T-form)                         -4.93012393601473883572e-05 (rel. diff 1.4e-31)
+PASS  LP_dI regular T-form = Brouwer form            max |residual| 4.0e-54
+PASS  LP_dI regular T-form = Brouwer form, exact     (rational arithmetic, 6 points)
+PASS  LP_dI regular at e = 0 and i = 0               min |denominator| 6.1e+00
+PASS  LP_dI critical divisor only in T               min |denominator| 4.8e+00
+PASS  LP_dI      eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 3.6e-05
+PASS  LP_dI      pole order at e -> 1 measured numerically = 6 (6.0000)
+      LP_sdh     1/e^0 and 1/sinI^0 removed
+      LP_sdh     0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (13 groups, eta^2 .. eta^6)
+PASS  LP_sdh (regular T-form)                        +8.76696496930600133843e-05 (rel. diff 5.5e-31)
+PASS  LP_sdh regular T-form = Brouwer form           max |residual| 2.0e-53
+PASS  LP_sdh regular T-form = Brouwer form, exact    (rational arithmetic, 6 points)
+PASS  LP_sdh regular at e = 0 and i = 0              min |denominator| 1.8e+01
+PASS  LP_sdh critical divisor only in T              min |denominator| 1.4e+01
+PASS  LP_sdh     eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 9.6e-04
+PASS  LP_sdh     pole order at e -> 1 measured numerically = 6 (6.0000)
+      LP_dz: factor 1/(1 + cos I) remains (singular only at I = 180 deg)
+      LP_dz      1/e^1 and 1/sinI^1 removed
+      LP_dz      0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (56 groups, eta^0 .. eta^6)
+PASS  LP_dz (regular T-form)                         +1.67450198758947940020e-04 (rel. diff 2.7e-30)
+PASS  LP_dz regular T-form = Brouwer form            max |residual| 1.3e-52
+PASS  LP_dz regular T-form = Brouwer form, exact     (rational arithmetic, 6 points)
+PASS  LP_dz regular at e = 0 and i = 0               min |denominator| 3.7e+01
+PASS  LP_dz critical divisor only in T               min |denominator| 2.1e+01
+PASS  LP_dz      eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 5.2e-04
+PASS  LP_dz      pole order at e -> 1 measured numerically = 6 (6.0000)
+PASS  S* = Q + R T exactly                           max |residual| 5.0e-53
+Phipps direct forms (e-regularized; used only for 55.4 < i < 124.6 deg):
+      LPP_de     1/e^0 and 1/sinI^0 removed
+      LPP_de     0 factor(s) 1 - e^2 written as eta^2; eta^4 -> eta^4 (13 groups, eta^0 .. eta^4)
+PASS  LPP_de with T2 -> T                            +4.22983053492530969248e-04 (rel. diff 1.1e-31)
+PASS  LPP_de with T2 -> T = Brouwer form             max |residual| 4.0e-53
+PASS  LPP_de with T2 -> T = Brouwer form, exact      (rational arithmetic, 6 points)
+PASS  LPP_de regular at e = 0                        min |denominator| 6.1e+00
+PASS  LPP_de finite at the critical inclination      min |denominator| 5.2e+00
+PASS  LPP_de     eta^4 left (pole order 4); coefficient of eta^-4 at e = 1 nonzero: max |.| 8.8e-05
+PASS  LPP_de     pole order at e -> 1 measured numerically = 4 (4.0000)
+      LPP_edl    1/e^0 and 1/sinI^0 removed
+      LPP_edl    0 factor(s) 1 - e^2 written as eta^2; eta^5 -> eta^3 (13 groups, eta^0 .. eta^3)
+PASS  LPP_edl with T2 -> T                           -2.16347177638700071608e-04 (rel. diff 1.9e-30)
+PASS  LPP_edl with T2 -> T = Brouwer form            max |residual| 4.0e-53
+PASS  LPP_edl with T2 -> T = Brouwer form, exact     (rational arithmetic, 6 points)
+PASS  LPP_edl regular at e = 0                       min |denominator| 6.1e+00
+PASS  LPP_edl finite at the critical inclination     min |denominator| 5.4e+00
+PASS  LPP_edl    eta^3 left (pole order 3); coefficient of eta^-3 at e = 1 nonzero: max |.| 3.6e-04
+PASS  LPP_edl    pole order at e -> 1 measured numerically = 3 (3.0000)
+      LPP_dI     1/e^0 and 1/sinI^0 removed (1/sinI kept)
+      LPP_dI     0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (13 groups, eta^2 .. eta^6)
+PASS  LPP_dI with T2 -> T                            -4.93012393601473883572e-05 (rel. diff 1.4e-31)
+PASS  LPP_dI with T2 -> T = Brouwer form             max |residual| 6.0e-54
+PASS  LPP_dI with T2 -> T = Brouwer form, exact      (rational arithmetic, 6 points)
+PASS  LPP_dI regular at e = 0                        min |denominator| 3.9e+00
+PASS  LPP_dI finite at the critical inclination      min |denominator| 4.3e+00
+PASS  LPP_dI     eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 7.9e-05
+PASS  LPP_dI     pole order at e -> 1 measured numerically = 6 (6.0000)
+      LPP_sdh    1/e^0 and 1/sinI^0 removed
+      LPP_sdh    0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (15 groups, eta^2 .. eta^6)
+PASS  LPP_sdh with T2 -> T                           +8.76696496930600133843e-05 (rel. diff 5.5e-31)
+PASS  LPP_sdh with T2 -> T = Brouwer form            max |residual| 2.0e-53
+PASS  LPP_sdh with T2 -> T = Brouwer form, exact     (rational arithmetic, 6 points)
+PASS  LPP_sdh regular at e = 0                       min |denominator| 1.8e+01
+PASS  LPP_sdh finite at the critical inclination     min |denominator| 1.4e+01
+PASS  LPP_sdh    eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 4.8e-03
+PASS  LPP_sdh    pole order at e -> 1 measured numerically = 6 (6.0000)
+      LPP_dz     1/e^1 and 1/sinI^0 removed (1/sinI kept)
+      LPP_dz     0 factor(s) 1 - e^2 written as eta^2; eta^6 -> eta^6 (57 groups, eta^0 .. eta^6)
+PASS  LPP_dz with T2 -> T                            +1.67450198758947940020e-04 (rel. diff 2.7e-30)
+PASS  LPP_dz with T2 -> T = Brouwer form             max |residual| 1.3e-52
+PASS  LPP_dz with T2 -> T = Brouwer form, exact      (rational arithmetic, 6 points)
+PASS  LPP_dz regular at e = 0                        min |denominator| 1.2e+01
+PASS  LPP_dz finite at the critical inclination      min |denominator| 1.3e+01
+PASS  LPP_dz     eta^6 left (pole order 6); coefficient of eta^-6 at e = 1 nonzero: max |.| 5.4e-03
+PASS  LPP_dz     pole order at e -> 1 measured numerically = 6 (6.0000)
+PASS  negative control: the exact test sees J3 -> -J3 in LP_dz
+PASS  LPP_de = derivatives of Q + R Tc for independent Tc, Tcp, exact
+PASS  LPP_edl = derivatives of Q + R Tc for independent Tc, Tcp, exact
+PASS  LPP_dI = derivatives of Q + R Tc for independent Tc, Tcp, exact
+PASS  LPP_sdh = derivatives of Q + R Tc for independent Tc, Tcp, exact
+PASS  LPP_dz = derivatives of Q + R Tc for independent Tc, Tcp, exact
+PASS  negative control: the generic test sees Tc -> Tc (1 + 1e-4) in LPP_de
+PASS  negative control: the generic test sees Tcp -> Tcp (1 + 1e-4) in LPP_dz
+
+BL_4: 126 PASS, 0 FAIL  (0.5 s)
+
+
+==== BL_5: MATLAB code generation ====
+      SEC_dsl    0 factor(s) 1 - e^2 written as eta^2; eta^9 -> eta^7 (8 groups, eta^3 .. eta^7)
+PASS  rate dsl (conditioned form)                    -1.43973683939371003594e-04 (rel. diff 5.0e-32)
+PASS  rate dsl conditioned form = BL_2 form          max |residual| 1.0e-53
+PASS  rate dsl conditioned form = BL_2 form, exact   (rational arithmetic, 6 points)
+PASS  SEC_dsl    eta^7 left (pole order 7); coefficient of eta^-7 at e = 1 nonzero: max |.| 3.5e-04
+PASS  SEC_dsl    pole order at e -> 1 measured numerically = 7 (7.0000)
+      SEC_dsg    0 factor(s) 1 - e^2 written as eta^2; eta^10 -> eta^8 (8 groups, eta^4 .. eta^8)
+PASS  rate dsg (conditioned form)                    -1.00667427598674827403e-04 (rel. diff 1.3e-30)
+PASS  rate dsg conditioned form = BL_2 form          max |residual| 0.0e+00
+PASS  rate dsg conditioned form = BL_2 form, exact   (rational arithmetic, 6 points)
+PASS  SEC_dsg    eta^8 left (pole order 8); coefficient of eta^-8 at e = 1 nonzero: max |.| 2.1e-03
+PASS  SEC_dsg    pole order at e -> 1 measured numerically = 8 (8.0000)
+      SEC_dsh    0 factor(s) 1 - e^2 written as eta^2; eta^10 -> eta^8 (5 groups, eta^4 .. eta^8)
+PASS  rate dsh (conditioned form)                    -1.50821892412547998552e-04 (rel. diff 1.0e-30)
+PASS  rate dsh conditioned form = BL_2 form          max |residual| 0.0e+00
+PASS  rate dsh conditioned form = BL_2 form, exact   (rational arithmetic, 6 points)
+PASS  SEC_dsh    eta^8 left (pole order 8); coefficient of eta^-8 at e = 1 nonzero: max |.| 3.6e-04
+PASS  SEC_dsh    pole order at e -> 1 measured numerically = 8 (8.0000)
+PASS  mp_sp_da                                       MATLAB code generated
+PASS  mp_sp_de                                       MATLAB code generated
+PASS  mp_sp_edl                                      MATLAB code generated
+PASS  mp_sp_dI                                       MATLAB code generated
+PASS  mp_sp_sdh                                      MATLAB code generated
+PASS  mp_sp_dz                                       MATLAB code generated
+PASS  mp_lp_de                                       MATLAB code generated
+PASS  mp_lpp_de                                      MATLAB code generated
+PASS  mp_lp_edl                                      MATLAB code generated
+PASS  mp_lpp_edl                                     MATLAB code generated
+PASS  mp_lp_dI                                       MATLAB code generated
+PASS  mp_lpp_dI                                      MATLAB code generated
+PASS  mp_lp_sdh                                      MATLAB code generated
+PASS  mp_lpp_sdh                                     MATLAB code generated
+PASS  mp_lp_dz                                       MATLAB code generated
+PASS  mp_lpp_dz                                      MATLAB code generated
+PASS  mp_sec_dsl                                     MATLAB code generated
+PASS  mp_sec_dsg                                     MATLAB code generated
+PASS  mp_sec_dsh                                     MATLAB code generated
+all 19 files written to ../private/
+
+BL_5: 34 PASS, 0 FAIL  (0.9 s)
+
+Now run the MATLAB tests: they compare mp_* with sy_* (test T6).
+
+==== BL_6: Brouwer (1959) as printed vs our derivation ====
+PASS  Brouwer l''/n0 - 1 = our dsl                   max |residual| 1.0e-53
+PASS  Brouwer g''/n0 = our dsg                       max |residual| 0.0e+00
+PASS  Brouwer h''/n0 = our dsh                       max |residual| 0.0e+00
+PASS  delta1 e, J5 factor corrected = ours           max |residual| 4.0e-53
+ERROR in Brouwer (1959) p. 394: printed delta1 e differs from ours:
+      printed - ours                                 -2.342122e-06 at the test point
+      printed - ours with J5 = 0                     +0.000000e+00 at the test point
+      J5 part, printed                               -1.362491e-05 at the test point
+      J5 part, ours                                  -1.128279e-05 at the test point
+      ratio printed/ours of the J5 sin g'' coefficient: 1/eta^4   (Brouwer's g5p/(g2p eta^2) should be g5p eta^2/g2p)
+PASS  delta1 I = -e delta1 e cos I/(eta^2 sin I)     max |residual| 0.0e+00
+PASS  delta1 l = ours (-dS*/dL)                      max |residual| 2.6e-52
+PASS  delta1 g = ours (-dS*/dG)                      max |residual| 1.1e-52
+PASS  delta1 h = ours (-dS*/dH)                      max |residual| 2.0e-53
+
+Table I (p. 387): printed vs exact
+  I = 40 deg, column 2: printed     1.350, exact     1.35051  (0.5 units of last digit)   (last digit)
+  I = 60 deg, column 3: printed    -1.202, exact    -1.25000  (48.0 units of last digit)   <-- ERROR in Brouwer (1959) Table I
+  I = 61 deg, column 3: printed    -1.576, exact    -1.57658  (0.6 units of last digit)   (last digit)
+  I = 63 deg, column 2: printed   234.760, exact   234.73161  (2.8 units of last digit)   (last digit)
+  I = 64 deg, column 2: printed   115.720, exact   115.73012  (1.0 units of last digit)   (last digit)
+  I = 65 deg, column 3: printed     1.120, exact     1.49109  (371.1 units of last digit)   <-- ERROR in Brouwer (1959) Table I
+  exact value at 60 deg: 5 (1/2)^4/(1 - 5/4) = -5/4
+
+Note added in proof: B4/B2^2 = -J4/J2^2 (printed: J4/J2^2); with Vinti's J4 = -J2^2: 1 (printed form gives -1)
+ERROR in Brouwer (1959) p. 396 (Vinti row): sign of J4/J2^2
+
+BL_6: 8 PASS, 0 FAIL  (0.0 s)
+BL_6: 4 ERROR line(s) = errors in the printed source, not in this derivation
+
+
+==== BL_7: hand-written parts, independent recomputation of the 30-digit references ====
+Part 1: anomalies
+PASS  cos f = (cos E - e)/(1 - e cos E)
+PASS  sin f = eta sin E/(1 - e cos E)
+PASS  df/dE = eta/(1 - e cos E)
+PASS  df/dl = rho^2/eta^3 (BL_lib fl, Brouwer eq. 5)
+PASS  df/de at fixed l = sin f (2 + e cos f)/eta^2 (BL_lib fe)
+PASS  d/de [(1+e)/sqrt(1-e^2)] = (1+e)/(1-e^2)^(3/2)
+PASS  inverse (bl_rv2coe): tan(E/2) = sqrt((1-e)/(1+e)) tan(f/2)
+Part 2: Lyddane recombination
+PASS  eo = e + de + O(eps^2)
+PASS  Mo = M + dl + O(eps^2)
+PASS  io = i + dI + O(eps^2)  (d io = 2 d sin(io/2)/cos(i/2))
+PASS  raano = raan + dh + O(eps^2)
+PASS  argpo = argp + dg + O(eps^2)
+PASS  rotation form exact: r cos(M + atan2(y, x)) = x cos M - y sin M
+PASS  rotation form exact: r sin(M + atan2(y, x)) = x sin M + y cos M
+Part 3: mirror branch
+PASS  bl_coe2rv P vector = Rz(raan) Rx(i) Rz(argp) e_x
+PASS  bl_coe2rv Q vector = Rz(raan) Rx(i) Rz(argp) e_y
+PASS  orbit normal = (sin raan sin i, -cos raan sin i, cos i) (bl_rv2coe)
+PASS  reflection: P(pi - i, -raan, argp) = diag(1,-1,1) P(i, raan, argp)
+PASS  reflection: Q(pi - i, -raan, argp) = diag(1,-1,1) Q(i, raan, argp)
+PASS  zonal potential invariant under y -> -y
+PASS  W1 even in c                                   max |residual| 0.0e+00
+PASS  S* even in c                                   max |residual| 0.0e+00
+PASS  SP_da even in c                                max |residual| 0.0e+00
+PASS  SP_de even in c                                max |residual| 0.0e+00
+PASS  SP_edl even in c                               max |residual| 0.0e+00
+PASS  LP_de even in c                                max |residual| 0.0e+00
+PASS  LP_edl even in c                               max |residual| 0.0e+00
+PASS  SP_dI odd in c                                 max |residual| 0.0e+00
+PASS  LP_dI odd in c                                 max |residual| 0.0e+00
+PASS  SP_sdh odd in c                                max |residual| 0.0e+00
+PASS  LP_sdh odd in c                                max |residual| 0.0e+00
+PASS  SP_dz(-c) = dz(c) - 2 sdh(c)/sinI              max |residual| 0.0e+00
+PASS  LP_dz(-c) = dz(c) - 2 sdh(c)/sinI              max |residual| 0.0e+00
+PASS  rate dsl even in c                             max |residual| 0.0e+00
+PASS  rate dsg even in c                             max |residual| 0.0e+00
+PASS  rate dsh odd in c                              max |residual| 0.0e+00
+PASS  SP_da 2 Pi-periodic in f at fixed f - l        max |residual| 0.0e+00
+PASS  SP_de 2 Pi-periodic in f at fixed f - l        max |residual| 0.0e+00
+PASS  SP_edl 2 Pi-periodic in f at fixed f - l       max |residual| 0.0e+00
+PASS  SP_dI 2 Pi-periodic in f at fixed f - l        max |residual| 0.0e+00
+PASS  SP_sdh 2 Pi-periodic in f at fixed f - l       max |residual| 2.2e-53
+PASS  SP_dz 2 Pi-periodic in f at fixed f - l        max |residual| 0.0e+00
+Part 4: Phipps T2
+PASS  T2 = 100 x - 5000 x^3 + (500000/3) x^5 + O(x^7)
+PASS  dT2/dx = (200 x^2 exp(-100 x^2) + expm1(-100 x^2))/x^2 (bl_t2.m)
+PASS  dT2/dx = 100 - 15000 x^2 + (2500000/3) x^4 + O(x^6) (series branch of bl_t2.m)
+PASS  dT2/dc = dT2/dx * (-10 c), x = 1 - 5 c^2
+      T2 == 1/x in double precision when exp(-100 x^2) < 2^-54, i.e. |x| > 0.611800
+PASS  threshold of the comment in bl_mean2osc.m (|x| > 0.612)
+      the double rule 'T2 differs from 1/x' is certain for |x| < 0.598502 and for |x| > 0.611800
+      series branch at |x| < 1/10000: truncation error of dT2/dx, relative, 8.333e-13
+      series branch at |x| < 1/1000000: truncation error of dT2/dx, relative, 8.333e-21
+Part 5: EGM2008 constants
+PASS  ref30_constants.csv: mu double within 2^-53 relative of 398600.4415
+PASS  ref30_constants.csv: re double within 2^-53 relative of 6378.1363
+      J2 = -sqrt(5) Cbar_20 = 1.0826261738522225584583703e-03
+PASS  ref30_constants.csv: J2 double within 2^-52 relative of -sqrt(5) Cbar_20
+PASS  ref30_constants.csv: J2 source value = -sqrt(5) Cbar_20 to 29 digits
+      J3 = -sqrt(7) Cbar_30 = -2.5324105185677222968645097e-06
+PASS  ref30_constants.csv: J3 double within 2^-52 relative of -sqrt(7) Cbar_30
+PASS  ref30_constants.csv: J3 source value = -sqrt(7) Cbar_30 to 29 digits
+      J4 = -sqrt(9) Cbar_40 = -1.6198975999169730000000000e-06
+PASS  ref30_constants.csv: J4 double within 2^-52 relative of -sqrt(9) Cbar_40
+PASS  ref30_constants.csv: J4 source value = -sqrt(9) Cbar_40 to 29 digits
+      J5 = -sqrt(11) Cbar_50 = -2.2775359073083618488507911e-07
+PASS  ref30_constants.csv: J5 double within 2^-52 relative of -sqrt(11) Cbar_50
+PASS  ref30_constants.csv: J5 source value = -sqrt(11) Cbar_50 to 29 digits
+Part 6: the 30-digit references, recomputed at 50 digits
+PASS  ref30_kepler.csv (84 pairs): max |E - Eref|/(1 + |M|)      4.05e-30 (tol 1e-27)
+PASS  ref30_coe2rv.csv (18 states): max relative error of r and v 2.50e-30 (tol 1e-25)
+PASS  ref30_rates.csv (16 states): max |rate - ref|/n0           3.93e-30 (tol 1e-25)
+PASS  ref30_t2.csv (58 values of c): max relative error of T2 and dT2/dc 3.15e-30 (tol 1e-25)
+PASS  ref30_fun_sp.csv (6 functions x 108 points): max |Maple - ref|/S 3.12e-30 (tol 1e-25)
+PASS  ref30_fun_lp.csv (5 functions x 108 points): max |Maple - ref|/S 2.93e-30 (tol 1e-25)
+PASS  ref30_fun_lpp.csv (5 functions x 108 points): max |Maple - ref|/S 4.04e-30 (tol 1e-25)
+PASS  ref30_fun_sec.csv (3 functions x 54 points): max |Maple - ref|/S 3.57e-30 (tol 1e-25)
+PASS  ref30_mean2osc_brouwer_classical.csv (15 states): max relative error of r and v 2.45e-30 (tol 1e-25)
+PASS  ref30_mean2osc_brouwer_classical.csv: max error of a (relative), e, i 3.66e-30 (tol 1e-25)
+PASS  ref30_mean2osc_brouwer_classical.csv: no state with 0.598 < |x| < 0.612 (Part 4: direct/T-form choice certain)
+PASS  ref30_mean2osc_brouwer_mirror.csv (17 states): max relative error of r and v 2.45e-30 (tol 1e-25)
+PASS  ref30_mean2osc_brouwer_mirror.csv: max error of a (relative), e, i 3.08e-30 (tol 1e-25)
+PASS  ref30_mean2osc_brouwer_mirror.csv: no state with 0.598 < |x| < 0.612 (Part 4: direct/T-form choice certain)
+PASS  ref30_mean2osc_phipps_classical.csv (16 states): max relative error of r and v 2.45e-30 (tol 1e-25)
+PASS  ref30_mean2osc_phipps_classical.csv: max error of a (relative), e, i 3.66e-30 (tol 1e-25)
+PASS  ref30_mean2osc_phipps_classical.csv: no state with 0.598 < |x| < 0.612 (Part 4: direct/T-form choice certain)
+PASS  ref30_mean2osc_phipps_mirror.csv (18 states): max relative error of r and v 2.45e-30 (tol 1e-25)
+PASS  ref30_mean2osc_phipps_mirror.csv: max error of a (relative), e, i 3.08e-30 (tol 1e-25)
+PASS  ref30_mean2osc_phipps_mirror.csv: no state with 0.598 < |x| < 0.612 (Part 4: direct/T-form choice certain)
+
+BL_7: 77 PASS, 0 FAIL  (7.0 s)

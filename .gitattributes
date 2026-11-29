@@ -1,0 +1,4 @@
+# Every file is stored and checked out byte for byte: no line-ending conversion.
+# sympy/run_all.py compares regenerated files with the shipped ones byte for byte, and two
+# shipped outputs of Windows runs keep their CR LF line endings on purpose.
+* -text

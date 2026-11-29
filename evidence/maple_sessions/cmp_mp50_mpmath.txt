@@ -1,0 +1,20 @@
+mp_lp_dI.m     60-digit max |rc6 - rc8| / max |f| = 2.46e-61
+mp_lp_de.m     60-digit max |rc6 - rc8| / max |f| = 2.66e-62
+mp_lp_dz.m     60-digit max |rc6 - rc8| / max |f| = 1.37e-60
+mp_lp_edl.m    60-digit max |rc6 - rc8| / max |f| = 8.09e-62
+mp_lp_sdh.m    60-digit max |rc6 - rc8| / max |f| = 1.24e-61
+mp_lpp_dI.m    60-digit max |rc6 - rc8| / max |f| = 1.18e-61
+mp_lpp_de.m    60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_lpp_dz.m    60-digit max |rc6 - rc8| / max |f| = 4.29e-61
+mp_lpp_edl.m   60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_lpp_sdh.m   60-digit max |rc6 - rc8| / max |f| = 2.2e-62
+mp_sec_dsg.m   60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_sec_dsh.m   60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_sec_dsl.m   60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_sp_dI.m     60-digit max |rc6 - rc8| / max |f| = 0.0
+mp_sp_da.m     60-digit max |rc6 - rc8| / max |f| = 7.88e-62
+mp_sp_de.m     60-digit max |rc6 - rc8| / max |f| = 1.62e-61
+mp_sp_dz.m     60-digit max |rc6 - rc8| / max |f| = 1.68e-61
+mp_sp_edl.m    60-digit max |rc6 - rc8| / max |f| = 1.19e-61
+mp_sp_sdh.m    60-digit max |rc6 - rc8| / max |f| = 0.0
+worst: 1.37e-60  (double eps 2.2e-16; 60-digit working precision 1e-60)

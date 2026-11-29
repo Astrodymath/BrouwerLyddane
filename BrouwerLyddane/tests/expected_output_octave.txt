@@ -1,0 +1,60 @@
+T1 Kepler (Mikkola + Halley) vs reference                                    0.000e+00  (tol 9e-16)  PASS
+T1 Kepler residual |E - e sin E - M| / max(1,|M|)                            1.776e-16  (tol 2e-15)  PASS
+T2 mean2osc brouwer classical (176 states), max rel. state diff              1.891e-15  (tol 1e-12)  PASS
+T2 mean2osc brouwer mirror    (285 states), max rel. state diff              1.843e-15  (tol 1e-12)  PASS
+T2 mean2osc phipps  classical (191 states), max rel. state diff              1.891e-15  (tol 1e-12)  PASS
+T2 mean2osc phipps  mirror    (300 states), max rel. state diff              1.843e-15  (tol 1e-12)  PASS
+   (T2: the expected near-critical and near-180 deg warnings were switched off during T2)
+T3 osc2mean vs reference (120 states), max rel. state diff                   7.311e-15  (tol 1e-12)  PASS
+T3 round trip osc -> mean -> osc, max rel. state diff                        2.032e-14  (tol 1e-12)  PASS
+   iterations: max 7, mean 4.3
+T4 secular rates vs reference (relative)                                     0.000e+00  (tol 1e-12)  PASS
+T5 e = 0 and i = 0 exactly: all outputs finite (1 = yes)                     0.000e+00  (tol 0e+00)  PASS
+T5 e = 0 exactly, i = 1.2: finite (1 = yes)                                  0.000e+00  (tol 0e+00)  PASS
+T5 mirror vs classical at i = 90 deg +- 1e-9 rad: |dr| [km]                  1.765e-12  (tol 1e-06)  PASS
+T6 skipped: no Maple-generated functions (run the Maple worksheets first)
+   J2 only, 1 day: max position error 407.578 m (J2), 101.708 m (J2/2)
+T7 J2-halving ratio, J2-only field (first-order terms): |ratio - 4|          7.327e-03  (tol 2e-01)  PASS
+   GNSS (26560 km, e 0.01, 55 deg), J2-J4, 1 day: max position error 14.37 m (Python mirror: 14.37 m)
+T7 GNSS 1-day error vs Python mirror (regression value) [m]                  3.028e-03  (tol 5e-01)  PASS
+T8.0 bl_options mu, re, J2..J5 equal the reference doubles: max |diff|       0.000e+00  (tol 0e+00)  PASS
+T8.1 bl_kepler, 84 pairs: max |E - Eref| (1 - e cos E)/(eps (1 + |M|))       9.948e-01  (tol 4e+00)  PASS
+T8.2 bl_coe2rv, 18 states: max relative error of r and v / (eps kappa)       4.884e-01  (tol 4e+00)  PASS
+T8.3 bl_secular_rates, 16 states: max |dM/dt - ref|/(n0 eps)                 9.803e-01  (tol 4e+00)  PASS
+T8.3 bl_secular_rates, 16 states: max |dargp/dt, draan/dt - ref|/(Sg eps)    2.144e+00  (tol 8e+00)  PASS
+T8.4 bl_t2, 58 values of c (|x| from 0 to 4): max relative error of T2 / eps  6.250e-01  (tol 4e+00)  PASS
+T8.4 bl_t2: max relative error of dT2/dc / eps                               1.735e+00  (tol 8e+00)  PASS
+T8.5 sy_sp  6 functions x 108 points: max |f - fref|/(eps S)                 8.192e+00  (tol 6e+01)  PASS
+T8.5 sy_lp  5 functions x 108 points: max |f - fref|/(eps S)                 2.522e+00  (tol 6e+01)  PASS
+T8.5 sy_lpp 5 functions x 108 points: max |f - fref|/(eps S)                 3.796e+00  (tol 6e+01)  PASS
+T8.5 sy_sec 3 functions x  54 points: max |f - fref|/(eps S)                 2.098e+00  (tol 6e+01)  PASS
+   (T8.5: S = sum of |terms| of the function written as a sum of monomials: rounding error bound ~ n eps S)
+T8.6 mean2osc sympy brouwer classical 15 states: max state error / (eps kappa)  9.572e-01  (tol 8e+00)  PASS
+T8.7 osc2mean sympy brouwer classical 15 states: max state error / (eps kappa)  1.170e+00  (tol 8e+00)  PASS
+T8.6 mean2osc sympy brouwer mirror    17 states: max state error / (eps kappa)  9.572e-01  (tol 8e+00)  PASS
+T8.7 osc2mean sympy brouwer mirror    17 states: max state error / (eps kappa)  3.450e+00  (tol 8e+00)  PASS
+T8.6 mean2osc sympy phipps  classical 16 states: max state error / (eps kappa)  9.572e-01  (tol 8e+00)  PASS
+T8.7 osc2mean sympy phipps  classical 16 states: max state error / (eps kappa)  1.170e+00  (tol 8e+00)  PASS
+T8.6 mean2osc sympy phipps  mirror    18 states: max state error / (eps kappa)  9.572e-01  (tol 8e+00)  PASS
+T8.7 osc2mean sympy phipps  mirror    18 states: max state error / (eps kappa)  3.450e+00  (tol 8e+00)  PASS
+T9.0 J2..J5 vs -sqrt(2n+1) Cbar_n0 of data/EGM2008_ICGEM_head.gfc: max |diff|  0.000e+00  (tol 0e+00)  PASS
+T9.0 mu, re vs the file header (GM/1e9, radius/1e3): max relative diff       0.000e+00  (tol 2e-16)  PASS
+T9.0 the file says tide_system tide_free (0 = yes)                           0.000e+00  (tol 0e+00)  PASS
+T9.1 bl_options('tide','free') is bl_options() (0 = identical)               0.000e+00  (tol 0e+00)  PASS
+T9.2 tide zero: |J2 change/(sqrt(5)*4.1736e-9) - 1|                          1.097e-11  (tol 1e-09)  PASS
+T9.2 tide zero: Cbar_20 = -J2/sqrt(5) vs -0.484169317390815e-3, relative     0.000e+00  (tol 9e-16)  PASS
+T9.3 tide zero: every other field unchanged (0 = identical)                  0.000e+00  (tol 0e+00)  PASS
+T9.4 tide with J2, or not free/zero: error bl_options:tide (misses of 4)     0.000e+00  (tol 0e+00)  PASS
+   LEO (6878 km, e 0.001, 51.6 deg), same mean elements, 1 day: zero-tide minus tide-free 3.964 m
+T9.5 that difference against the README value 3.964 m: |diff| [m]            4.697e-04  (tol 1e-02)  PASS
+T10.1 skipped: this interpreter has no string class (GNU Octave)
+T10.2 input checks raise the documented identifier (22 cases): misses        0.000e+00  (tol 0e+00)  PASS
+T10.3 int32 input gives the double result: max |diff|                        0.000e+00  (tol 0e+00)  PASS
+T10.4 warnings once per call with the row count (5 calls of 50 rows): misses  0.000e+00  (tol 0e+00)  PASS
+T10.5 onfail = flag, invalid options: error bl_options:value (0 = yes)       0.000e+00  (tol 0e+00)  PASS
+T10.5 onfail = flag, Maple set missing: error bl_functions:missing (0 = yes)  0.000e+00  (tol 0e+00)  PASS
+   T10.6: 36 states, status 0/1: 33/3, iterations max 61
+T10.6 osc2mean e 0.99-0.997 at perigee: round trip |dr| / (a eps/(1 - e)), max  9.005e+00  (tol 1e+03)  PASS
+T10.7 independence from the split of an undefined angle (12 splits): max rel. state diff  1.639e-15  (tol 1e-13)  PASS
+ALL TESTS PASSED
+ans = 1

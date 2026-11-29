@@ -1,0 +1,31 @@
+R2 perigee grid, phipps/mirror: 1596 states; status 0/1/2: 1544/52/0; max it (status 0) 48, (status 1) 140
+   status 0: worst round trip 1.15e-11 rel (9.17e-05 m) at e 0.9970 i 160.0, residual 4.7e-14
+   status 1: worst round trip 2.72e-10 rel (0.00182 m) at e 0.9970 i 80.0, residual 6.8e-11
+R2 perigee grid, brouwer/mirror crit_tol 1e-6: 1596 states; status 0/1/2: 1543/53/0; max it (status 0) 48, (status 1) 140
+   status 0: worst round trip 1.15e-11 rel (9.17e-05 m) at e 0.9970 i 160.0, residual 4.7e-14
+   status 1: worst round trip 2.72e-10 rel (0.00182 m) at e 0.9970 i 80.0, residual 6.8e-11
+R3 grid, default: 1920 states; status 0/1/2: 1680/102/138; max it (status 0) 27, (status 1) 97
+   status 0: worst round trip 6.68e-14 rel (3.89e-06 m) at e 0.8000 i 62.0, residual 7.6e-14
+   status 1: worst round trip 2.78e-11 rel (0.03 m) at e 0.9900 i 178.0, residual 3.3e-08
+   status 2: #, #: the mean-element iterate: mean inclination # deg is above # deg with retrograde = 'classical': Lyddane's classical formulas are singular at # deg; use bl_options('retrograde','mirror').
+   status 2: #: no convergence in # iterations (best residual #, round-off level #). Near # deg the classical branch is ill-conditioned; use bl_options('retrograde','mirror').
+   status 2: #: the iteration diverged at # (mean-element iterate e = # >= #; osculating e = #). Near # deg the classical branch is ill-conditioned; use bl_options('retrograde','mirror').
+   status 2 rows: e in [0.000 0.999], i in [178.0 180.0]
+R3 grid, phipps+mirror: 1920 states; status 0/1/2: 1920/0/0; max it (status 0) 12, (status 1) 0
+   status 0: worst round trip 4.69e-14 rel (0.000399 m) at e 0.9990 i 28.5, residual 4.8e-14
+random 1500, default: 1500 states; status 0/1/2: 1459/8/33; max it (status 0) 13, (status 1) 13
+   status 0: worst round trip 4.45e-14 rel (3.91e-07 m) at e 0.8631 i 84.1, residual 1.7e-14
+   status 1: worst round trip 5.62e-15 rel (3.01e-07 m) at e 0.8285 i 176.3, residual 1.5e-12
+   status 2: #: no convergence in # iterations (best residual #, round-off level #). The iteration entered the critical band |#cos^# i| < # (osculating i = # deg) and found no solution outside it; use bl_options('critical','phipps').
+   status 2: #: the iteration diverged at # (mean-element iterate e = # >= #; osculating e = #). The iteration entered the critical band |#cos^# i| < # (osculating i = # deg) and found no solution outside it; use bl_options('critical','phipps').
+   status 2: #: the mean inclination # deg is inside the critical band |#cos^# i| < #; use bl_options('critical','phipps').
+   status 2 rows: e in [0.013 0.928], i in [62.8 117.2]
+random 1500, phipps+mirror: 1500 states; status 0/1/2: 1500/0/0; max it (status 0) 8, (status 1) 0
+   status 0: worst round trip 4.75e-14 rel (2.03e-06 m) at e 0.8717 i 93.5, residual 7.0e-15
+near 180, classical: 240 states; status 0/1/2: 0/168/72; max it (status 0) 0, (status 1) 128
+   status 1: worst round trip 1.05e-12 rel (2.4e-05 m) at e 0.7000 i 178.0, residual 1.2e-09
+   status 2: #, #: the mean-element iterate: mean inclination # deg is above # deg with retrograde = 'classical': Lyddane's classical formulas are singular at # deg; use bl_options('retrograde','mirror').
+   status 2: #: no convergence in # iterations (best residual #, round-off level #). Near # deg the classical branch is ill-conditioned; use bl_options('retrograde','mirror').
+   status 2 rows: e in [0.010 0.700], i in [178.0 179.5]
+near 180, mirror: 240 states; status 0/1/2: 240/0/0; max it (status 0) 6, (status 1) 0
+   status 0: worst round trip 1.54e-14 rel (1.38e-07 m) at e 0.7000 i 179.0, residual 1.8e-15

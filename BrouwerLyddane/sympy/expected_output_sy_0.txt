@@ -1,0 +1,9 @@
+==== sy_0: canonical tools and the Delaunay seed (polar-nodal) ====
+PASS  E: (e^2 + kappa)^2 + (eta sigma)^2 = e^2 (1 + kappa)^2 (exact)
+PASS  E: sin^2 E + cos^2 E = 1 (exact)
+PASS  {DEL, DEL} = JS (exact)                                    (36 entries)
+PASS  {DEL, DEL} = JS (40 digits at the point)                   max |residual| 0.0e+00
+PASS  sy_lib operators = Poisson brackets with the Delaunay variables (exact) (25 identities)
+PASS  sy_lib operators = Poisson brackets with the Delaunay variables (40 digits at the point) max |residual| 0.0e+00
+PASS  negative control: a wrong df/de is seen (40 digits at the point) |residual| 8.465e-01
+sy_0: 7 PASS, 0 FAIL

@@ -1,0 +1,83 @@
+BrouwerLyddane check 2, 2026-11-25_0814
+MATLAB/Octave version 8.4.0, x86_64-pc-linux-gnu
+package: <folder>/BrouwerLyddane
+coefficient functions: sympy
+
+ID     item                                                                                               value   tolerance  result
+   P1 table: relative variation over 10 days along bl_propagate at full J2; ratios E(1)/E(1/2), E(1/2)/E(1/4);
+   first-order part |c1|/E(1) from the 4-level fit
+   orbit     energy   ratio   ratio   |c1|/E          H_z   ratio   ratio   |c1|/E
+   LEO    4.569e-06   4.003   4.001   0.0000    7.995e-07   4.000   4.000   0.0000
+   SSO    1.174e-05   3.999   3.998   0.0000    5.731e-07   4.004   4.000   0.0001
+   LEOe   4.208e-06   4.037   4.009   0.0003    7.120e-07   4.016   4.000   0.0002
+   EQe    1.729e-06   4.011   4.004   0.0000    2.793e-07   4.002   4.001   0.0000
+   GNSS   6.804e-08   4.000   4.000   0.0000    1.403e-08   4.000   4.000   0.0000
+   GTO    2.122e-05   3.997   4.000   0.0002    4.777e-06   3.973   3.998   0.0000
+   MOL    2.938e-05   3.997   3.998   0.0001    4.002e-06   4.001   3.998   0.0001
+   HEO    4.454e-05   4.059   3.952   0.0022    6.829e-06   4.033   3.957   0.0011
+   EQ     1.196e-09   5.992   4.462   0.0041    4.624e-10   4.000   4.000   0.0007
+P1.1   energy (J2-J5 potential) conserved along BL trajectories to O(J2^2): max |c1|/E, 9 orbits      4.120e-03     5.0e-02  PASS
+P1.2   polar angular momentum H_z conserved to O(J2^2): max |c1|/E, 9 orbits                          1.122e-03     5.0e-02  PASS
+   P1.3 table: H_z variation over 30/s days (8001 epochs); argp swing in the window; ratios; |c1|/E (4-level fit)
+   LEO    8.007e-07   argp swing   106 deg   ratios  3.999  4.001   |c1|/E  0.0001
+   SSO    5.748e-07   argp swing   -93 deg   ratios  3.999  4.000   |c1|/E  0.0000
+   LEOe   7.286e-07   argp swing   175 deg   ratios  4.002  3.997   |c1|/E  0.0005
+   EQe    2.793e-07   argp swing   437 deg   ratios  4.002  4.001   |c1|/E  0.0000
+   GTO    4.668e-06   argp swing    24 deg   ratios  3.890  3.992   |c1|/E  0.0000
+P1.3   H_z over a fixed swing of the perigee (long-period terms): max |c1|/E, 5 orbits                4.619e-04     5.0e-02  PASS
+   P2 table: mean elements from the true osculating state over 3 days, at full J2; ratios; |c1|/E
+   LEO
+      a spread/a     4.561e-06   ratios  3.999  4.000   |c1|/E  0.0001
+      e spread       4.080e-06   ratios  4.241  4.096   |c1|/E  0.0041
+      i spread       9.039e-07   ratios  4.000  4.001   |c1|/E  0.0002
+      lambda drift   7.027e-04   ratios  3.971  3.938   |c1|/E  0.0082
+      raan drift     3.478e-06   ratios  5.734  5.133   |c1|/E  0.0018
+   SSO
+      a spread/a     1.167e-05   ratios  3.986  3.994   |c1|/E  0.0001
+      e spread       6.497e-06   ratios  3.994  3.993   |c1|/E  0.0007
+      i spread       5.273e-07   ratios  3.993  3.996   |c1|/E  0.0000
+      lambda drift   1.381e-03   ratios  3.969  3.929   |c1|/E  0.0095
+      raan drift     1.255e-06   ratios  5.200  4.537   |c1|/E  0.0163
+   LEOe
+      a spread/a     4.156e-06   ratios  4.007  4.001   |c1|/E  0.0004
+      e spread       2.564e-06   ratios  4.029  4.028   |c1|/E  0.0022
+      i spread       1.874e-06   ratios  4.009  4.001   |c1|/E  0.0006
+      lambda drift   7.546e-04   ratios  3.989  3.961   |c1|/E  0.0056
+      raan drift     1.532e-06   ratios  5.118  4.655   |c1|/E  0.0004
+   GNSS
+      a spread/a     6.803e-08   ratios  4.000  4.000   |c1|/E  0.0000
+      e spread       4.277e-08   ratios  4.009  4.005   |c1|/E  0.0000
+      i spread       7.610e-09   ratios  4.001  4.001   |c1|/E  0.0000
+      lambda drift   2.117e-06   ratios  3.217  2.875   |c1|/E  0.2432
+      raan drift     3.038e-08   ratios  4.029  4.014   |c1|/E  0.0001
+   GTO
+      a spread/a     2.106e-05   ratios  3.988  3.991   |c1|/E  0.0005
+      e spread       2.429e-06   ratios  4.023  4.013   |c1|/E  0.0002
+      i spread       1.495e-06   ratios  4.008  4.005   |c1|/E  0.0001
+      lambda drift   1.106e-03   ratios  3.952  3.901   |c1|/E  0.0130
+      raan drift     1.112e-05   ratios  3.970  3.990   |c1|/E  0.0008
+   MOL  (info: inside the critical band, Phipps option)
+      a spread/a     2.911e-05   ratios  4.008  4.067   |c1|/E  0.0102
+      e spread       6.212e-06   ratios  4.167  3.834   |c1|/E  0.0410
+      i spread       5.374e-06   ratios  3.992  3.997   |c1|/E  0.0002
+      lambda drift   6.966e-04   ratios  4.001  4.030   |c1|/E  0.0049
+      raan drift     7.942e-07   ratios  4.502  3.559   |c1|/E  0.1106
+P2.1   mean a from the truth constant to O(J2^2): max |c1|/E, 5 orbits                                4.862e-04     5.0e-02  PASS
+P2.2   mean e from the truth constant to O(J2^2): max |c1|/E                                          4.129e-03     5.0e-02  PASS
+P2.3   mean i from the truth constant to O(J2^2): max |c1|/E                                          6.253e-04     5.0e-02  PASS
+P2.4   mean longitude advances at bl_secular_rates to O(J2^2): max |c1|/E                             2.432e-01     5.0e-02  FAIL
+P2.5   mean raan advances at bl_secular_rates to O(J2^2): max |c1|/E                                  1.630e-02     5.0e-02  PASS
+   P2.6 table: LEOe, mean elements from the truth over 15/s days (2000 epochs, RelTol 1e-12), argp swing 87 deg
+      e spread       2.756e-06   ratios  4.024  3.996   |c1|/E  0.0026
+      i spread       1.884e-06   ratios  3.999  3.998   |c1|/E  0.0003
+P2.6   mean e and i from the truth constant over a fixed swing of the perigee: max |c1|/E             2.646e-03     5.0e-02  PASS
+   P3 table: max |D'Omega D - Omega| in Delaunay variables (momenta in units of L) at full J2; ratios; |c1|/E
+   LEOe   7.747e-05   ratios  1.999  1.999   |c1|/E  1.0013
+   E30    1.485e-05   ratios  2.057  2.029   |c1|/E  0.9447
+   GTO    7.470e-05   ratios  2.067  2.034   |c1|/E  0.9355
+   RET    4.192e-05   ratios  2.454  1.751   |c1|/E  1.1856
+   MOL    1.340e-05   ratios  1.786  1.732   |c1|/E  1.5425
+P3.1   mean -> osculating map canonical through first order: max |c1|/E, 5 states                     1.543e+00     5.0e-02  FAIL
+
+8 of 10 items passed, 6430 s.  CHECK 2 FAILED: P2.4, P3.1
+log: <folder>/check2/check2_log_sympy_2026-11-25_0814.txt
