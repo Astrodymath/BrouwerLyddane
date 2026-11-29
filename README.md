@@ -18,7 +18,7 @@ Version 1.2 (v01-02), 29 Nov 2026.
 | `evidence/` | records of runs that support statements of the documentation but belong to no test (Maple session dependence, the osc2mean stress test, the tide effect, a line-ending simulation) |
 | `VALIDATION.md` | how to verify the release yourself: every step, what it needs, how long it takes, and its success condition |
 | `LICENSE` | BSD 3-Clause (the toolbox, the derivations, the tests and the checks). One file is an exception: `check1b/gen/bl_numpy.py`, a transcription of Orekit's Brouwer–Lyddane model, is under the Apache License 2.0 (`check1b/gen/LICENSE-APACHE-2.0.txt`, `check1b/gen/NOTICE_bl_numpy.md`) |
-| `CITATION.cff` | how to cite this release |
+| `CITATION.cff`, `.zenodo.json` | how to cite this release; the metadata of its Zenodo archive |
 
 ## Getting started
 

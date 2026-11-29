@@ -1,0 +1,33 @@
+{
+  "title": "BrouwerLyddane: Brouwer–Lyddane mean and osculating elements for MATLAB, generated from scratch",
+  "upload_type": "software",
+  "version": "1.2",
+  "description": "<p>Brouwer's (1959) artificial-satellite theory with Lyddane's (1963) non-singular assembly, for the zonal problem J2 to J5, as a MATLAB toolbox. Every coefficient function is generated symbolically from scratch, twice, by two independent derivations (sympy and Maple) that share no code. The release ships the derivations, the generated code, the tests, and two separate checks with their success conditions.</p><p>Licence: BSD 3-Clause; one file of check 1B (check1b/gen/bl_numpy.py, a transcription of Orekit's model) is under the Apache License 2.0.</p>",
+  "creators": [
+    {
+      "name": "Martinusi, Vladimir",
+      "affiliation": "Stephen B. Klein Faculty of Aerospace Engineering, Technion – Israel Institute of Technology",
+      "orcid": "0000-0001-9689-7657"
+    }
+  ],
+  "license": "bsd-3-clause",
+  "keywords": [
+    "Brouwer",
+    "Lyddane",
+    "artificial satellite theory",
+    "mean elements",
+    "osculating elements",
+    "zonal harmonics",
+    "MATLAB",
+    "Maple",
+    "sympy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Astrodymath/BrouwerLyddane",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

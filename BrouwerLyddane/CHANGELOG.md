@@ -7,7 +7,8 @@ byte-identical to the validated rc10 except `tests/run_tests.m`; `run_tests` in 
 output byte for byte). The release changes text only: the "release candidate" labels are removed from the titles
 of the documents; the front-page `README.md` gets a "Getting started" section (download, path, a complete example
 from r, v to one day of propagation, run verbatim in GNU Octave 8.4 with the printed result, where to read next);
-and `CITATION.cff` (how to cite) and `.gitattributes` (no line-ending conversion by git, so that a
+and `CITATION.cff` (how to cite), `.zenodo.json` (the metadata of the Zenodo archive; Zenodo could not read the
+first `CITATION.cff`, which listed two licences, and the publication of 29 Nov 05:42 UTC failed) and `.gitattributes` (no line-ending conversion by git, so that a
 clone has the same bytes as the release; the exact-reproduction checks of `sympy/run_all.py` compare bytes) are
 added.
 
